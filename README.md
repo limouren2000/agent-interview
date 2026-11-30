@@ -6,10 +6,10 @@
 >
 > 🔥 **持续更新：已收录至 2026-11-27 的最新面经**
 
-<img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1084%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1084 篇">
-<img src="https://img.shields.io/static/v1?label=Agent&message=899&color=3EE0C5&style=for-the-badge" alt="Agent 899">
-<img src="https://img.shields.io/static/v1?label=%E5%90%8E%E7%AB%AF&message=185&color=8BA4C8&style=for-the-badge" alt="后端 185">
-<img src="https://img.shields.io/static/v1?label=%E6%9D%A5%E6%BA%90&message=%E7%89%9B%E5%AE%A2%20586%20%C2%B7%20%E5%B0%8F%E7%BA%A2%E4%B9%A6%20498&color=5B7CFA&style=for-the-badge" alt="来源 牛客 586 · 小红书 498">
+<img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1095%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1095 篇">
+<img src="https://img.shields.io/static/v1?label=Agent&message=904&color=3EE0C5&style=for-the-badge" alt="Agent 904">
+<img src="https://img.shields.io/static/v1?label=%E5%90%8E%E7%AB%AF&message=191&color=8BA4C8&style=for-the-badge" alt="后端 191">
+<img src="https://img.shields.io/static/v1?label=%E6%9D%A5%E6%BA%90&message=%E7%89%9B%E5%AE%A2%20586%20%C2%B7%20%E5%B0%8F%E7%BA%A2%E4%B9%A6%20509&color=5B7CFA&style=for-the-badge" alt="来源 牛客 586 · 小红书 509">
 <img src="https://img.shields.io/static/v1?label=%E6%9B%B4%E6%96%B0&message=2026-11-30&color=3D4F6F&style=for-the-badge" alt="更新 2026-11-30">
 <a href="https://github.com/limouren2000/agent-interview/stargazers"><img src="https://img.shields.io/github/stars/limouren2000/agent-interview?style=for-the-badge" alt="GitHub stars"></a>
 <a href="#版权"><img src="https://img.shields.io/static/v1?label=copyright&message=%E5%8E%9F%E4%BD%9C%E8%80%85%E6%89%80%E6%9C%89&color=6B7280&style=for-the-badge" alt="版权归原作者"></a>
@@ -37,9 +37,9 @@
 
 ## 亮点
 
-- 📚 **1084 篇**公开面经，一篇一个文件，按发帖日期排列
-- 🧭 分成 **Agent / 大模型应用（899）** 和 **后端（185）** 两个目录
-- 🔗 来源以 **牛客 586**、**小红书 498** 为主
+- 📚 **1095 篇**公开面经，一篇一个文件，按发帖日期排列
+- 🧭 分成 **Agent / 大模型应用（904）** 和 **后端（191）** 两个目录
+- 🔗 来源以 **牛客 586**、**小红书 509** 为主
 - 🗓️ 发帖跨度 **2025-11-03 至 2026-11-27**，统计随收录更新
 - 🗂️ 每篇含一行基本信息、速览，以及按原文顺序整理的正文
 - ⚠️ 本仓库整理已公开的帖子，不声称对每篇都做了独立真伪核验
@@ -65,29 +65,29 @@
 
 | 收录 | Agent / 大模型应用 | 后端 | 来源 | 发帖跨度 |
 | --- | --- | --- | --- | --- |
-| 1084 篇 | 899 | 185 | 牛客 586 · 小红书 498 | 2025-11-03 至 2026-11-27 |
+| 1095 篇 | 904 | 191 | 牛客 586 · 小红书 509 | 2025-11-03 至 2026-11-27 |
 
 统计与 [`data/index.json`](data/index.json) 及 `agent/`、`backend/` 目录文件一致，随收录更新。公司、岗位和月份分布都从文件名或索引字段计算，不含未具名条目，也不另外编造考点标签。
 
 ### 热门公司 Top 15
 
-按文件名中的公司字段统计，不含「未具名公司」「小厂」等泛称。占比按全部 1084 篇计算。
+按文件名中的公司字段统计，不含「未具名公司」「小厂」等泛称。占比按全部 1095 篇计算。
 
 | 排名 | 公司 | 篇数 | 占比 | 分布 |
 | ---: | --- | ---: | ---: | --- |
-| 1 | 字节跳动 | 138 | 12.7% | ████████████████████ |
+| 1 | 字节跳动 | 139 | 12.7% | ████████████████████ |
 | 2 | 淘天 | 62 | 5.7% | █████████ |
-| 3 | 快手 | 54 | 5.0% | ████████ |
-| 4 | 百度 | 50 | 4.6% | ███████ |
+| 3 | 快手 | 56 | 5.1% | ████████ |
+| 4 | 百度 | 51 | 4.7% | ███████ |
 | 5 | 小红书 | 40 | 3.7% | ██████ |
 | 6 | 腾讯 | 35 | 3.2% | █████ |
-| 7 | 美团 | 33 | 3.0% | █████ |
-| 8 | 蚂蚁集团 | 31 | 2.9% | ████ |
+| 7 | 美团 | 34 | 3.1% | █████ |
+| 8 | 蚂蚁集团 | 31 | 2.8% | ████ |
 | 9 | 拼多多 | 28 | 2.6% | ████ |
 | 10 | 阿里云 | 24 | 2.2% | ███ |
 | 11 | 阿里巴巴 | 21 | 1.9% | ███ |
 | 12 | 华为 | 20 | 1.8% | ███ |
-| 13 | 携程 | 19 | 1.8% | ███ |
+| 13 | 携程 | 20 | 1.8% | ███ |
 | 14 | 京东 | 16 | 1.5% | ██ |
 | 15 | 滴滴 | 14 | 1.3% | ██ |
 
@@ -98,22 +98,22 @@
 | 月份 | 篇数 | 占比 | 分布 |
 | --- | ---: | ---: | --- |
 | 2025-11 | 5 | 0.5% | █ |
-| 2025-12 | 6 | 0.6% | █ |
-| 2026-01 | 6 | 0.6% | █ |
+| 2025-12 | 6 | 0.5% | █ |
+| 2026-01 | 6 | 0.5% | █ |
 | 2026-02 | 33 | 3.0% | ███ |
-| 2026-03 | 76 | 7.0% | ██████ |
-| 2026-04 | 145 | 13.4% | ████████████ |
+| 2026-03 | 76 | 6.9% | ██████ |
+| 2026-04 | 145 | 13.2% | ████████████ |
 | 2026-05 | 46 | 4.2% | ████ |
 | 2026-06 | 17 | 1.6% | █ |
-| 2026-07 | 44 | 4.1% | ████ |
-| 2026-08 | 124 | 11.4% | ██████████ |
-| 2026-09 | 188 | 17.3% | ███████████████ |
-| 2026-10 | 244 | 22.5% | ████████████████████ |
-| 2026-11 | 150 | 13.8% | ████████████ |
+| 2026-07 | 44 | 4.0% | ████ |
+| 2026-08 | 128 | 11.7% | ██████████ |
+| 2026-09 | 191 | 17.4% | ████████████████ |
+| 2026-10 | 246 | 22.5% | ████████████████████ |
+| 2026-11 | 152 | 13.9% | ████████████ |
 
 ### 常见岗位
 
-从文件名里统计到的常见岗位（取公司名后的岗位字段，按出现次数；不含轮次、招聘类型和未具名条目）：`Agent开发` 315 `AI应用开发` 163 `AIAgent开发` 89 `后端开发` 37 `后端` 32 `大模型应用开发` 25 `Agent` 24 `AI应用研发` 23 `Agent算法` 21 `后端Agent开发` 20 `大模型应用算法` 19 `AI全栈` 11 `AIAgent` 11 `服务端开发` 10 `Java开发` 9
+从文件名里统计到的常见岗位（取公司名后的岗位字段，按出现次数；不含轮次、招聘类型和未具名条目）：`Agent开发` 315 `AI应用开发` 166 `AIAgent开发` 89 `后端开发` 39 `后端` 32 `大模型应用开发` 25 `Agent` 24 `AI应用研发` 23 `Agent算法` 21 `后端Agent开发` 20 `大模型应用算法` 19 `AI全栈` 11 `AIAgent` 11 `服务端开发` 10 `Java开发` 9
 
 index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实习` 193 `秋招` 127 `日常实习` 63 `暑期实习` 49 `校招` 31 `社招` 20 `提前批` 4 `春招` 2
 
@@ -149,6 +149,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-11-19 | 上汽智能座舱面经 | [文件](agent/2026-11-19-上汽-AI应用开发.md) | [原文](https://www.xiaohongshu.com/explore/6afd4aa500000000230104b1) |
 | 2026-11-19 | 上海某初创 agent开发技术面 | [文件](agent/2026-11-19-上海某初创-Agent开发-技术面.md) | [原文](https://www.xiaohongshu.com/explore/6afdd112000000002b03b4d6) |
 | 2026-11-18 | 11.17 三一集团面试记录 | [文件](agent/2026-11-18-三一集团-AI应用工程师-一面.md) | [原文](https://www.xiaohongshu.com/explore/6afc3268000000001802686d) |
+| 2026-11-18 | 卓望-AI应用开发-一面面经 | [文件](agent/2026-11-18-卓望-AI应用开发-一面.md) | [原文](https://www.xiaohongshu.com/explore/6afdb10a000000002a01e441) |
 | 2026-11-14 | 阿里Agent安全一面凉经 | [文件](agent/2026-11-14-阿里-Agent安全-实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6af7dcb7000000002b019295) |
 | 2026-11-13 | 科大讯飞Agent一面 | [文件](agent/2026-11-13-科大讯飞-Agent研发-一面.md) | [原文](https://www.xiaohongshu.com/explore/6af6b9f9000000002b011598) |
 | 2026-11-12 | 巨一科技AI应用开发面经 | [文件](agent/2026-11-12-巨一科技-AI应用开发.md) | [原文](https://www.xiaohongshu.com/explore/6af55883000000001802aaa2) |
@@ -159,13 +160,13 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-11-12 | 好未来AI研发面经 | [文件](agent/2026-11-12-好未来-AI研发-秋招-一面二面HRBP面.md) | [原文](https://www.xiaohongshu.com/explore/6af58ebd0000000026026e20) |
 | 2026-11-12 | 拼多多Agent开发第一轮 | [文件](agent/2026-11-12-拼多多-Agent开发-第一轮.md) | [原文](https://www.xiaohongshu.com/explore/6af55785000000002b0388bc) |
 | 2026-11-12 | 偏实习+场景 | [文件](agent/2026-11-12-未具名公司-Agent方向-偏实习场景.md) | [原文](https://www.xiaohongshu.com/explore/6af5b2b1000000002b028b83) |
-| 2026-11-12 | 偏实习+发散 | [文件](agent/2026-11-12-未具名公司-Agent方向-偏实习发散.md) | [原文](https://www.xiaohongshu.com/explore/6af5b35f0000000016030348) |
 
 <details>
-<summary>更早的 869 篇</summary>
+<summary>更早的 874 篇</summary>
 
 | 发帖日期 | 标题 | 文件 | 原文 |
 | --- | --- | --- | --- |
+| 2026-11-12 | 偏实习+发散 | [文件](agent/2026-11-12-未具名公司-Agent方向-偏实习发散.md) | [原文](https://www.xiaohongshu.com/explore/6af5b35f0000000016030348) |
 | 2026-11-11 | 双非本硕字节实习offer(附面经) | [文件](agent/2026-11-11-字节跳动-AI应用开发-实习-一面二面三面.md) | [原文](https://www.xiaohongshu.com/explore/6af3fe0b00000000250110e7) |
 | 2026-11-11 | 快手基础模型部一面面经 | [文件](agent/2026-11-11-快手-基础模型部-一面.md) | [原文](https://www.xiaohongshu.com/explore/6af40de2000000002b01fcd8) |
 | 2026-11-11 | 天津某初创agent开发 | [文件](agent/2026-11-11-天津某初创-Agent开发-技术总监面.md) | [原文](https://www.xiaohongshu.com/explore/6af3c587000000001f0161a5) |
@@ -174,6 +175,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-11-11 | 字节跳动 Agent开发（抖音开发）技术一面 | [文件](agent/2026-11-11-字节跳动-Agent开发-抖音开发-技术一面.md) | [原文](https://www.xiaohongshu.com/explore/6af3b88b00000000250138f8) |
 | 2026-11-11 | 11.09 淘天AI应用开发 二面 已约三面 | [文件](agent/2026-11-11-淘天-AI应用开发-二面-局部.md) | [原文](https://www.xiaohongshu.com/explore/6af3e6a0000000002a018013) |
 | 2026-11-11 | 多益网络面经 | [文件](agent/2026-11-11-多益网络-AI应用开发.md) | [原文](https://www.xiaohongshu.com/explore/6af3d81c000000001c0323d7) |
+| 2026-11-11 | 平安银行-AI应用面经 | [文件](agent/2026-11-11-平安银行-AI应用.md) | [原文](https://www.xiaohongshu.com/explore/6af3d69b0000000025010cc8) |
 | 2026-11-10 | 蔚来agent开发面经 | [文件](agent/2026-11-10-蔚来-Agent开发-日常实习.md) | [原文](https://www.xiaohongshu.com/explore/6af2e0e40000000025008ef4) |
 | 2026-11-10 | 网易云音乐全栈三面 | [文件](agent/2026-11-10-网易云音乐-全栈-三面.md) | [原文](https://www.xiaohongshu.com/explore/6af2a369000000002b010aed) |
 | 2026-11-09 | 11.6 阿里云 Agent 平台 二面 沙箱和安全被追了半小时 | [文件](agent/2026-11-09-阿里云-Agent平台-二面.md) | [原文](https://www.xiaohongshu.com/explore/6af141a2000000003602ff79) |
@@ -336,6 +338,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-10-15 | 平安银行AIAGENT开发一面 45min | [文件](agent/2026-10-15-平安银行-AIAgent开发-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6ad059050000000012039ea6) |
 | 2026-10-15 | 网易云音乐一面 | [文件](agent/2026-10-15-网易云音乐-一面-Agent项目方向.md) | [原文](https://www.xiaohongshu.com/explore/6ad0f16a000000001c01c1f2) |
 | 2026-10-15 | 阿里日常实习大模型应用开发一面 | [文件](agent/2026-10-15-阿里-大模型应用开发-日常实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6ad0a280000000001303cb4e) |
+| 2026-10-15 | 经纬恒润-AI智能体开发-校招面经 | [文件](agent/2026-10-15-经纬恒润-AI智能体开发-校招.md) | [原文](https://www.xiaohongshu.com/explore/6ad04b1f000000001203f34e) |
 | 2026-10-14 | 字节AI Agent开发工程师（质量方向）TikTok Shop一面 | [文件](agent/2026-10-14-字节跳动-AIAgent开发-一面.md) | [原文](https://www.nowcoder.com/feed/main/detail/57326acc86fb4f72a21d09e1410e5121) |
 | 2026-10-14 | 10.12淘天AI应用研发一面 | [文件](agent/2026-10-14-淘天-AI应用研发-一面.md) | [原文](https://www.xiaohongshu.com/explore/6acf187a000000001a028c66) |
 | 2026-10-14 | 10.14 科大讯飞Agent Harness一面 | [文件](agent/2026-10-14-科大讯飞-AgentHarness-一面.md) | [原文](https://www.xiaohongshu.com/explore/6acf353b000000001a02b30b) |
@@ -593,6 +596,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-08-24 | 虾皮Agent开发一面面经 | [文件](agent/2026-08-24-Shopee-Agent开发-一面.md) | [原文](https://www.nowcoder.com/feed/main/detail/79fe3fc8f8cb4c4d9beca478f4279e3a) |
 | 2026-08-24 | 小红书Agent开发实习生一面凉经，附百度Agent凉经 | [文件](agent/2026-08-24-小红书-Agent开发-实习-一面.md) | [原文](https://www.nowcoder.com/feed/main/detail/e319aadc79a9479397a6661a7f5ca088) |
 | 2026-08-24 | 某厂秋招Agent二面 | [文件](agent/2026-08-24-未具名公司-Agent开发-秋招-二面.md) | [原文](https://www.xiaohongshu.com/explore/6a8c4fc8000000003400eec7) |
+| 2026-08-24 | 快手-AI应用开发-留用实习-一面面经 | [文件](agent/2026-08-24-快手-AI应用开发-留用实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a8c0a58000000001700b718) |
 | 2026-08-23 | 阿里淘天 agent开发 三面 | [文件](agent/2026-08-23-淘天-Agent开发-社招-三面.md) | [原文](https://www.nowcoder.com/feed/main/detail/b6b453976c2d4e43a872054d695c2fe2) |
 | 2026-08-23 | 深信服 agent 三面 | [文件](agent/2026-08-23-深信服-Agent开发-三面.md) | [原文](https://www.nowcoder.com/feed/main/detail/b64e8fddbfc642ec9aa33bcdb9aab9aa) |
 | 2026-08-23 | 顺丰 agent开发 二面 | [文件](agent/2026-08-23-顺丰-Agent开发-二面.md) | [原文](https://www.nowcoder.com/feed/main/detail/93a26b84a6634558b7228bf350c709b5) |
@@ -609,6 +613,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-08-18 | 今日面经（AFU阿芙） | [文件](agent/2026-08-18-AFU阿芙-AI应用工程-交付部署.md) | [原文](https://www.xiaohongshu.com/explore/6a83d40d0000000005030aed) |
 | 2026-08-18 | 字节agent岗秋招一面 | [文件](agent/2026-08-18-字节跳动-Trae-Agent-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a8429990000000005030945) |
 | 2026-08-18 | 阿里 Agent 面试 | [文件](agent/2026-08-18-阿里-Agent-面试.md) | [原文](https://www.xiaohongshu.com/explore/6a8479a6000000000502b5f8) |
+| 2026-08-18 | 快手-AI应用开发-秋招-一面面经 | [文件](agent/2026-08-18-快手-AI应用开发-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a848029000000003303216d) |
 | 2026-08-17 | 曹操出行Agent实习面经 | [文件](agent/2026-08-17-曹操出行-Agent开发-实习.md) | [原文](https://www.nowcoder.com/feed/main/detail/1650bd48a48644138ebf2362740abc86) |
 | 2026-08-17 | 阿里淘天 agent开发 二面 | [文件](agent/2026-08-17-淘天-Agent开发-二面.md) | [原文](https://www.nowcoder.com/feed/main/detail/061b68e50121468ca1f882bef5c957f4) |
 | 2026-08-17 | 拼多多提前批AI Agent一面面经 | [文件](agent/2026-08-17-拼多多-AIAgent开发-提前批-一面.md) | [原文](https://www.nowcoder.com/feed/main/detail/d0c1a59663a2408fb9f8b52b87ccaaec) |
@@ -1076,7 +1081,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-11-20 | 深势java后端一面面经 | [文件](backend/2026-11-20-深势-Java后端-实习-一面-局部.md) | [原文](https://www.xiaohongshu.com/explore/6aff086b000000002a039e16) |
 
 <details>
-<summary>更早的 155 篇</summary>
+<summary>更早的 161 篇</summary>
 
 | 发帖日期 | 标题 | 文件 | 原文 |
 | --- | --- | --- | --- |
@@ -1137,6 +1142,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-10-22 | 腾讯-ieg-三面凉经 | [文件](backend/2026-10-22-腾讯IEG-后端-三面.md) | [原文](https://www.xiaohongshu.com/explore/6ad9ace2000000002c020166) |
 | 2026-10-22 | 小厂面经 | [文件](backend/2026-10-22-小厂.md) | [原文](https://www.xiaohongshu.com/explore/6ad9fd68000000002c0214a4) |
 | 2026-10-22 | 偏后端项目+八股 | [文件](backend/2026-10-22-未具名公司-后端方向.md) | [原文](https://www.xiaohongshu.com/explore/6ad9fc07000000002a03263d) |
+| 2026-10-22 | SNK中国-JAVA服务器面经 | [文件](backend/2026-10-22-SNK中国-JAVA服务器.md) | [原文](https://www.xiaohongshu.com/explore/6ad9b740000000002a039a5b) |
 | 2026-10-21 | 10.21小红书一面面经 | [文件](backend/2026-10-21-小红书-AI开放小工具后端开发-实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6ad875d7000000003101cc2f) |
 | 2026-10-21 | 偏场景+八股 | [文件](backend/2026-10-21-未具名公司-后端方向.md) | [原文](https://www.xiaohongshu.com/explore/6ad8c572000000002a013d3a) |
 | 2026-10-21 | 通通易联面经 | [文件](backend/2026-10-21-通通易联-后端-一面二面.md) | [原文](https://www.xiaohongshu.com/explore/6ad87b01000000002c030cdb) |
@@ -1209,6 +1215,9 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-09-14 | 京东jds后端一面 | [文件](backend/2026-09-14-京东-后端-JDS-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa7b02f000000002802da49) |
 | 2026-09-14 | 帆软后端开发二面 | [文件](backend/2026-09-14-帆软-后端开发-二面.md) | [原文](https://www.xiaohongshu.com/explore/6aa3f52b0000000011031bf7) |
 | 2026-09-13 | 9.3滴滴后端开发一面面经 | [文件](backend/2026-09-13-滴滴-后端开发-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa64b81000000002802eb4e) |
+| 2026-09-12 | momenta-开发-一面面经 | [文件](backend/2026-09-12-momenta-开发-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa537ca0000000011035a9b) |
+| 2026-09-12 | 字节跳动-后端开发-一面面经 | [文件](backend/2026-09-12-字节跳动-后端开发-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa535920000000026015807) |
+| 2026-09-12 | 美团-研发-实习-一面面经 | [文件](backend/2026-09-12-美团-研发-实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa53a24000000002601756c) |
 | 2026-09-11 | CVTE 视频软件开发面经 | [文件](backend/2026-09-11-CVTE-软件开发-秋招.md) | [原文](https://www.xiaohongshu.com/explore/6aa3cf7a0000000011032ba5) |
 | 2026-09-11 | 招银网络-一面（回忆版）- 2026.9.11 | [文件](backend/2026-09-11-招银网络-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa37b0c000000002503776c) |
 | 2026-09-11 | 招银网科-一面面经 | [文件](backend/2026-09-11-招银网科-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aa3b0a100000000290124b3) |
@@ -1225,6 +1234,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-09-02 | 字节 广告crm 一面 | [文件](backend/2026-09-02-字节跳动-广告crm-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a97ef67000000002b01ffe1) |
 | 2026-09-02 | 9.2吉利java后端一面 | [文件](backend/2026-09-02-吉利-Java后端-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a97c8b500000000290137fa) |
 | 2026-09-01 | 京东-实习-一面面经 | [文件](backend/2026-09-01-京东-实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a96daff000000001203e770) |
+| 2026-08-30 | 携程-AI面面经 | [文件](backend/2026-08-30-携程-AI面.md) | [原文](https://www.xiaohongshu.com/explore/6a930943000000001f01eafa) |
 | 2026-08-29 | 8.26科大讯飞java一面 | [文件](backend/2026-08-29-科大讯飞-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a92fe8f000000001f000280) |
 | 2026-08-28 | 百度后端二面 | [文件](backend/2026-08-28-百度-后端-秋招-二面.md) | [原文](https://www.xiaohongshu.com/explore/6a90e7ab000000000302aad5) |
 | 2026-08-27 | Garena 服务器后端 一面 | [文件](backend/2026-08-27-Garena-服务器后端-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a8feccb000000002a03e9e1) |
@@ -1232,6 +1242,7 @@ index 里已填写招聘类型的 489 篇（其余未填，不补推）：`实�
 | 2026-08-26 | 快手 风控 一面 | [文件](backend/2026-08-26-快手-风控-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a8ebb8d000000002a03c0f3) |
 | 2026-08-24 | 虾皮 供应链 一面 | [文件](backend/2026-08-24-虾皮-供应链-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a8be5f90000000033011bcd) |
 | 2026-08-21 | 8.21百度二面 | [文件](backend/2026-08-21-百度-后端开发-二面.md) | [原文](https://www.xiaohongshu.com/explore/6a880ac7000000003100f636) |
+| 2026-08-21 | 百度-后端开发-秋招-一面面经 | [文件](backend/2026-08-21-百度-后端开发-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6a87f4ac0000000034009c6a) |
 | 2026-08-19 | 后端开发面经 | [文件](backend/2026-08-19-数字华兴-Java后端开发.md) | [原文](https://www.xiaohongshu.com/explore/6a8524430000000006006269) |
 | 2026-08-18 | 26年后端面经（七） | [文件](backend/2026-08-18-未具名公司-后端Agent开发-面经七.md) | [原文](https://www.xiaohongshu.com/explore/6a845e990000000025008344) |
 | 2026-08-13 | 26年后端面经（六） | [文件](backend/2026-08-13-未具名公司-后端Agent开发-面经六.md) | [原文](https://www.xiaohongshu.com/explore/6a7dc94c0000000005022d1f) |

@@ -392,6 +392,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-11-18-卓望-AI应用开发-一面.md",
+    "title": "卓望-AI应用开发-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6afdb10a000000002a01e441",
+    "folder": "agent",
+    "publish_time": "2026-11-18",
+    "type": null
+  },
+  {
     "path": "backend/2026-11-16-滴滴-后端-一面.md",
     "title": "滴滴-后端-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6afad928000000002203ae19",
@@ -612,6 +620,14 @@
     "title": "金山办公-服务端开发-校招-二面面经",
     "url": "https://www.xiaohongshu.com/explore/6af43b51000000002b0019b1",
     "folder": "backend",
+    "publish_time": "2026-11-11",
+    "type": null
+  },
+  {
+    "path": "agent/2026-11-11-平安银行-AI应用.md",
+    "title": "平安银行-AI应用面经",
+    "url": "https://www.xiaohongshu.com/explore/6af3d69b0000000025010cc8",
+    "folder": "agent",
     "publish_time": "2026-11-11",
     "type": null
   },
@@ -1960,6 +1976,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-10-22-SNK中国-JAVA服务器.md",
+    "title": "SNK中国-JAVA服务器面经",
+    "url": "https://www.xiaohongshu.com/explore/6ad9b740000000002a039a5b",
+    "folder": "backend",
+    "publish_time": "2026-10-22",
+    "type": null
+  },
+  {
     "path": "agent/2026-10-21-美团-Agent开发-日常实习-一面.md",
     "title": "美团Agent开发一面凉经：RAG被问到第七层，我卡在一个没有标题的Markdown上",
     "url": "https://www.nowcoder.com/feed/main/detail/d944d7a4276c435abbc42400c2bbe69c",
@@ -2515,6 +2539,14 @@
     "path": "agent/2026-10-15-阿里-大模型应用开发-日常实习-一面.md",
     "title": "阿里日常实习大模型应用开发一面",
     "url": "https://www.xiaohongshu.com/explore/6ad0a280000000001303cb4e",
+    "folder": "agent",
+    "publish_time": "2026-10-15",
+    "type": null
+  },
+  {
+    "path": "agent/2026-10-15-经纬恒润-AI智能体开发-校招.md",
+    "title": "经纬恒润-AI智能体开发-校招面经",
+    "url": "https://www.xiaohongshu.com/explore/6ad04b1f000000001203f34e",
     "folder": "agent",
     "publish_time": "2026-10-15",
     "type": null
@@ -4144,6 +4176,30 @@
     "type": null
   },
   {
+    "path": "backend/2026-09-12-美团-研发-实习-一面.md",
+    "title": "美团-研发-实习-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aa53a24000000002601756c",
+    "folder": "backend",
+    "publish_time": "2026-09-12",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-12-momenta-开发-一面.md",
+    "title": "momenta-开发-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aa537ca0000000011035a9b",
+    "folder": "backend",
+    "publish_time": "2026-09-12",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-12-字节跳动-后端开发-一面.md",
+    "title": "字节跳动-后端开发-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aa535920000000026015807",
+    "folder": "backend",
+    "publish_time": "2026-09-12",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-11-浪潮-智能体开发.md",
     "title": "浪潮智能体开发面经",
     "url": "https://www.nowcoder.com/feed/main/detail/a8854ce3fa4b45cb8d73ec92c798a63b",
@@ -4784,6 +4840,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-08-30-携程-AI面.md",
+    "title": "携程-AI面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a930943000000001f01eafa",
+    "folder": "backend",
+    "publish_time": "2026-08-30",
+    "type": null
+  },
+  {
     "path": "agent/2026-08-29-百度-Agent开发-一面.md",
     "title": "百度agent一面",
     "url": "https://www.nowcoder.com/feed/main/detail/53542e2dcfd44b1d84b0ae55b4fc1b35",
@@ -5104,6 +5168,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-08-24-快手-AI应用开发-留用实习-一面.md",
+    "title": "快手-AI应用开发-留用实习-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a8c0a58000000001700b718",
+    "folder": "agent",
+    "publish_time": "2026-08-24",
+    "type": null
+  },
+  {
     "path": "agent/2026-08-23-淘天-Agent开发-社招-三面.md",
     "title": "阿里淘天 agent开发 三面",
     "url": "https://www.nowcoder.com/feed/main/detail/b6b453976c2d4e43a872054d695c2fe2",
@@ -5131,6 +5203,14 @@
     "path": "backend/2026-08-21-百度-后端开发-二面.md",
     "title": "8.21百度二面",
     "url": "https://www.xiaohongshu.com/explore/6a880ac7000000003100f636",
+    "folder": "backend",
+    "publish_time": "2026-08-21",
+    "type": null
+  },
+  {
+    "path": "backend/2026-08-21-百度-后端开发-秋招-一面.md",
+    "title": "百度-后端开发-秋招-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a87f4ac0000000034009c6a",
     "folder": "backend",
     "publish_time": "2026-08-21",
     "type": null
@@ -5251,6 +5331,14 @@
     "path": "agent/2026-08-18-AFU阿芙-AI应用工程-交付部署.md",
     "title": "今日面经（AFU阿芙）",
     "url": "https://www.xiaohongshu.com/explore/6a83d40d0000000005030aed",
+    "folder": "agent",
+    "publish_time": "2026-08-18",
+    "type": null
+  },
+  {
+    "path": "agent/2026-08-18-快手-AI应用开发-秋招-一面.md",
+    "title": "快手-AI应用开发-秋招-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a848029000000003303216d",
     "folder": "agent",
     "publish_time": "2026-08-18",
     "type": null
