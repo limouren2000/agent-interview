@@ -2024,6 +2024,38 @@
     "type": null
   },
   {
+    "path": "backend/2026-10-24-虾皮-开发岗-一面二面-局部.md",
+    "title": "又一个虾皮面经，base北京",
+    "url": "https://www.xiaohongshu.com/explore/6adcb134000000003300cb94",
+    "folder": "backend",
+    "publish_time": "2026-10-24",
+    "type": null
+  },
+  {
+    "path": "backend/2026-10-24-科大讯飞-java开发-秋招-一面二面三面HR-局部.md",
+    "title": "科大讯飞秋招面经",
+    "url": "https://www.xiaohongshu.com/explore/6adca6bf000000002b02b572",
+    "folder": "backend",
+    "publish_time": "2026-10-24",
+    "type": "秋招"
+  },
+  {
+    "path": "backend/2026-10-24-美团-后端开发-一面-局部.md",
+    "title": "美团一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6adca60d000000002b01dd82",
+    "folder": "backend",
+    "publish_time": "2026-10-24",
+    "type": null
+  },
+  {
+    "path": "agent/2026-10-24-阿里-ai应用开发-一面-局部.md",
+    "title": "阿里一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6adc9e87000000002c034764",
+    "folder": "agent",
+    "publish_time": "2026-10-24",
+    "type": null
+  },
+  {
     "path": "backend/2026-10-23-小红书-AI开放小工具后端开发-实习-二面.md",
     "title": "10.23小红书ai小工具leader面面经",
     "url": "https://www.xiaohongshu.com/explore/6adb59a4000000003101db54",
@@ -5328,6 +5360,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-08-29-百度-后端-秋招-二面.md",
+    "title": "8.27 百度后端二面",
+    "url": "https://www.xiaohongshu.com/explore/6a92f123000000002303ed46",
+    "folder": "backend",
+    "publish_time": "2026-08-29",
+    "type": "秋招"
+  },
+  {
     "path": "agent/2026-08-28-阿里控股-Agent开发-一面.md",
     "title": "阿里控股 agent开发 一面",
     "url": "https://www.nowcoder.com/feed/main/detail/85c8873901c744688fa7267145b9b3ce",
@@ -5670,6 +5710,22 @@
     "folder": "backend",
     "publish_time": "2026-08-19",
     "type": null
+  },
+  {
+    "path": "backend/2026-08-19-百度-后端-秋招-一面.md",
+    "title": "8.19 百度后端一面",
+    "url": "https://www.xiaohongshu.com/explore/6a85c9be0000000029032bd1",
+    "folder": "backend",
+    "publish_time": "2026-08-19",
+    "type": "秋招"
+  },
+  {
+    "path": "backend/2026-08-19-京东-后端-秋招-一面.md",
+    "title": "8.19京东后端一面",
+    "url": "https://www.xiaohongshu.com/explore/6a85c38c000000002c0075b6",
+    "folder": "backend",
+    "publish_time": "2026-08-19",
+    "type": "秋招"
   },
   {
     "path": "agent/2026-08-18-阿里云-Agent开发-秋招-一面.md",
