@@ -448,6 +448,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-11-20-腾讯IEG-后端-实习-一面二面三面.md",
+    "title": "腾讯IEG后端实习面经",
+    "url": "https://www.xiaohongshu.com/explore/6b0020a7000000002b03795b",
+    "folder": "backend",
+    "publish_time": "2026-11-20",
+    "type": "实习"
+  },
+  {
     "path": "agent/2026-11-19-得物-云原生AI平台研发-一面.md",
     "title": "得物云原生AI平台研发工程师一面凉经",
     "url": "https://www.xiaohongshu.com/explore/6afe5712000000002b007127",
@@ -1544,6 +1552,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-10-30-美团-数据开发-二面.md",
+    "title": "美团数据开发二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ae4a2f8000000000e024c10",
+    "folder": "backend",
+    "publish_time": "2026-10-30",
+    "type": null
+  },
+  {
     "path": "agent/2026-10-29-代码一行-AIAgent开发-一面.md",
     "title": "上海初创ai agent一面 （代码一行公司）",
     "url": "https://www.nowcoder.com/feed/main/detail/3141e54fe5d8423badb13fddc36c6ba1",
@@ -1952,6 +1968,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-10-25-美团-数据开发-日常实习-一面.md",
+    "title": "美团数据开发一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6addad6c000000002b01c06e",
+    "folder": "backend",
+    "publish_time": "2026-10-25",
+    "type": "日常实习"
+  },
+  {
     "path": "backend/2026-10-24-卓望数码-全栈开发工程师-秋招-AI面.md",
     "title": "值得记录的 AI 面试",
     "url": "https://www.xiaohongshu.com/explore/6adcc184000000002c03ab8b",
@@ -2259,6 +2283,14 @@
     "path": "backend/2026-10-21-通联数据-软件开发-一面二面.md",
     "title": "通联数据软件开发 一面+二面",
     "url": "https://www.xiaohongshu.com/explore/6ad84d63000000002b01ff12",
+    "folder": "backend",
+    "publish_time": "2026-10-21",
+    "type": null
+  },
+  {
+    "path": "backend/2026-10-21-得物-数据平台开发-二面.md",
+    "title": "得物数据开发二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ad83bd7000000002b00ef6b",
     "folder": "backend",
     "publish_time": "2026-10-21",
     "type": null
@@ -3035,6 +3067,14 @@
     "path": "backend/2026-10-11-拼多多-服务端开发-一面.md",
     "title": "pdd服务端开发一面凉经",
     "url": "https://www.xiaohongshu.com/explore/6acb62370000000018004d29",
+    "folder": "backend",
+    "publish_time": "2026-10-11",
+    "type": null
+  },
+  {
+    "path": "backend/2026-10-11-得物-Java数据开发-一面.md",
+    "title": "得物Java数据开发一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6acb012e0000000018038239",
     "folder": "backend",
     "publish_time": "2026-10-11",
     "type": null
@@ -4264,6 +4304,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-09-16-用友-全栈开发-高潜-二面.md",
+    "title": "用友-全栈开发【高潜】（二面）",
+    "url": "https://www.xiaohongshu.com/explore/6aaab5500000000011032e7d",
+    "folder": "backend",
+    "publish_time": "2026-09-16",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-15-淘天-AI应用开发-一面.md",
     "title": "淘天AI应用开发一面",
     "url": "https://www.nowcoder.com/feed/main/detail/e8202d996bf24b92aaceefda2456875c",
@@ -4699,6 +4747,14 @@
     "path": "backend/2026-09-09-小米-Java-一面.md",
     "title": "小米-Java-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6aa162ff000000001203401d",
+    "folder": "backend",
+    "publish_time": "2026-09-09",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-09-用友-全栈开发-高潜-一面.md",
+    "title": "用友-全栈开发【高潜】（一面）",
+    "url": "https://www.xiaohongshu.com/explore/6aa10aac0000000028036034",
     "folder": "backend",
     "publish_time": "2026-09-09",
     "type": null
@@ -5219,6 +5275,14 @@
     "path": "backend/2026-08-30-携程-AI面.md",
     "title": "携程-AI面面经",
     "url": "https://www.xiaohongshu.com/explore/6a930943000000001f01eafa",
+    "folder": "backend",
+    "publish_time": "2026-08-30",
+    "type": null
+  },
+  {
+    "path": "backend/2026-08-30-用友-AI面-高潜人才计划.md",
+    "title": "用友AI面（高潜人才计划）",
+    "url": "https://www.xiaohongshu.com/explore/6a940c78000000000b0242a2",
     "folder": "backend",
     "publish_time": "2026-08-30",
     "type": null
@@ -5942,6 +6006,14 @@
     "folder": "agent",
     "publish_time": "2026-08-12 09:47",
     "type": "社招"
+  },
+  {
+    "path": "agent/2026-08-11-中小厂-大模型测评-一面.md",
+    "title": "中小厂一面：大模型测评",
+    "url": "https://www.xiaohongshu.com/explore/6a7aa1d0000000002403fc31",
+    "folder": "agent",
+    "publish_time": "2026-08-11",
+    "type": null
   },
   {
     "path": "agent/2026-08-10-字节跳动-AI应用开发-一面.md",
