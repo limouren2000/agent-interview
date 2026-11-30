@@ -184,6 +184,14 @@
     "type": "秋招"
   },
   {
+    "path": "backend/2026-11-25-华为-通用软件开发-秋招-一面.md",
+    "title": "华为-通用软件开发-秋招-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b06afb1000000002c00f04c",
+    "folder": "backend",
+    "publish_time": "2026-11-25",
+    "type": null
+  },
+  {
     "path": "backend/2026-11-24-深圳某小厂-后端开发-日常实习-一面.md",
     "title": "深圳某小厂后端一面",
     "url": "https://www.xiaohongshu.com/explore/6b0560d300000000180299ff",
@@ -341,6 +349,14 @@
     "url": "https://www.xiaohongshu.com/explore/6afc3268000000001802686d",
     "folder": "agent",
     "publish_time": "2026-11-18",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-16-滴滴-后端-一面.md",
+    "title": "滴滴-后端-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6afad928000000002203ae19",
+    "folder": "backend",
+    "publish_time": "2026-11-16",
     "type": null
   },
   {
@@ -4668,6 +4684,14 @@
     "title": "百度后端一面",
     "url": "https://www.xiaohongshu.com/explore/6a8ff992000000002a03daca",
     "folder": "backend",
+    "publish_time": "2026-08-27",
+    "type": null
+  },
+  {
+    "path": "agent/2026-08-27-淘天-Agent优化-秋招-一面.md",
+    "title": "淘天-Agent优化-秋招-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a8fe57e00000000240051e8",
+    "folder": "agent",
     "publish_time": "2026-08-27",
     "type": null
   },
