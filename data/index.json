@@ -360,6 +360,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-11-20-科大讯飞-Agent-二面.md",
+    "title": "科大讯飞-Agent-二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6affd0a5000000001802e4f0",
+    "folder": "agent",
+    "publish_time": "2026-11-20",
+    "type": null
+  },
+  {
     "path": "agent/2026-11-19-得物-云原生AI平台研发-一面.md",
     "title": "得物云原生AI平台研发工程师一面凉经",
     "url": "https://www.xiaohongshu.com/explore/6afe5712000000002b007127",
@@ -2792,6 +2800,14 @@
     "type": "日常实习"
   },
   {
+    "path": "agent/2026-10-12-美团-Agent-一面.md",
+    "title": "美团-Agent-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6acc4c530000000015011b68",
+    "folder": "agent",
+    "publish_time": "2026-10-12",
+    "type": null
+  },
+  {
     "path": "backend/2026-10-11-拼多多-服务端研发-秋招-一面.md",
     "title": "10.11 拼多多面试记录",
     "url": "https://www.xiaohongshu.com/explore/6acb00c50000000018016509",
@@ -3176,6 +3192,14 @@
     "type": "实习"
   },
   {
+    "path": "backend/2026-10-01-虾皮-研发-一面.md",
+    "title": "虾皮-研发-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6abe0a810000000002013d82",
+    "folder": "backend",
+    "publish_time": "2026-10-01",
+    "type": null
+  },
+  {
     "path": "backend/2026-10-正浩创新-后端-一面二面HR.md",
     "title": "正浩创新后端 一二面+HR",
     "url": "https://www.xiaohongshu.com/explore/6ad81601000000003301a575",
@@ -3206,6 +3230,14 @@
     "folder": "agent",
     "publish_time": "2026-09-30",
     "type": "实习"
+  },
+  {
+    "path": "agent/2026-09-30-阿里云-AI研发-二面.md",
+    "title": "阿里云-AI研发-二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6abc8adc000000001303d349",
+    "folder": "agent",
+    "publish_time": "2026-09-30",
+    "type": null
   },
   {
     "path": "agent/2026-09-29-小红书-AI应用开发-秋招.md",
@@ -3336,6 +3368,14 @@
     "type": "秋招"
   },
   {
+    "path": "agent/2026-09-25-华为-AI开发-线下面一面二面三面.md",
+    "title": "华为-AI开发-线下面一面二面三面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ab62556000000001b01ef68",
+    "folder": "agent",
+    "publish_time": "2026-09-25",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-24-理想-智能体应用研发-一面.md",
     "title": "理想智能体应用开发一面",
     "url": "https://www.nowcoder.com/feed/main/detail/5857f695ca2c4edda99e2befd20afafd",
@@ -3387,6 +3427,14 @@
     "path": "agent/2026-09-24-字节跳动-一面-Agent项目方向.md",
     "title": "字节-一面（回忆版）- 2026.9.24",
     "url": "https://www.xiaohongshu.com/explore/6ab4d63b000000000100b544",
+    "folder": "agent",
+    "publish_time": "2026-09-24",
+    "type": null
+  },
+  {
+    "path": "agent/2026-09-24-恒生电子-AI面.md",
+    "title": "恒生电子-AI面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ab3fd8d000000000a01e0fe",
     "folder": "agent",
     "publish_time": "2026-09-24",
     "type": null
@@ -3686,6 +3734,14 @@
     "folder": "agent",
     "publish_time": "2026-09-21",
     "type": "校招"
+  },
+  {
+    "path": "agent/2026-09-21-阿里千问-AI开发-一面.md",
+    "title": "阿里千问-AI开发-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ab0e8a80000000031017152",
+    "folder": "agent",
+    "publish_time": "2026-09-21",
+    "type": null
   },
   {
     "path": "agent/2026-09-20-阿里云-AI应用开发-一面.md",
@@ -4144,6 +4200,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-09-13-韶音-AI应用-二面.md",
+    "title": "韶音-AI应用-二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aa66514000000000b00d1ef",
+    "folder": "agent",
+    "publish_time": "2026-09-13",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-12-携程-后端Agent开发-一面.md",
     "title": "携程一面-后端agent开发",
     "url": "https://www.nowcoder.com/feed/main/detail/0829b30b5e4040ff91b3827ec1b53584",
@@ -4291,6 +4355,14 @@
     "path": "backend/2026-09-11-招银网科-一面.md",
     "title": "招银网科-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6aa3b0a100000000290124b3",
+    "folder": "backend",
+    "publish_time": "2026-09-11",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-11-帆软-后端开发-一面.md",
+    "title": "帆软-后端开发-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aa35c82000000002b003bf5",
     "folder": "backend",
     "publish_time": "2026-09-11",
     "type": null
@@ -4664,6 +4736,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-09-02-中兴-未来领军软开-三面.md",
+    "title": "中兴-未来领军软开-三面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a977237000000000b00f524",
+    "folder": "agent",
+    "publish_time": "2026-09-02",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-01-亚信安全-Agent开发-一面.md",
     "title": "9.2 亚信安全 Agent 开发岗一面面经",
     "url": "https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a",
@@ -4708,6 +4788,14 @@
     "title": "京东-实习-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6a96daff000000001203e770",
     "folder": "backend",
+    "publish_time": "2026-09-01",
+    "type": null
+  },
+  {
+    "path": "agent/2026-09-01-中兴-未来领军软开-二面.md",
+    "title": "中兴-未来领军软开-二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a962372000000002601b748",
+    "folder": "agent",
     "publish_time": "2026-09-01",
     "type": null
   },
@@ -4771,6 +4859,14 @@
     "path": "agent/2026-08-31-数坤科技-一面-Agent项目方向.md",
     "title": "【秋招の区】数坤科技-一面-2026.8.24",
     "url": "https://www.xiaohongshu.com/explore/6a952295000000002903fba2",
+    "folder": "agent",
+    "publish_time": "2026-08-31",
+    "type": null
+  },
+  {
+    "path": "agent/2026-08-31-中兴-未来领军软开-一面.md",
+    "title": "中兴-未来领军软开-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a94d627000000002502514f",
     "folder": "agent",
     "publish_time": "2026-08-31",
     "type": null
