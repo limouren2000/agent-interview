@@ -192,6 +192,30 @@
     "type": null
   },
   {
+    "path": "backend/2026-11-25-美团-软件开发工程师后端方向-秋招-一面.md",
+    "title": "美团-软件开发工程师后端方向-秋招-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b0698d7000000002a0245a6",
+    "folder": "backend",
+    "publish_time": "2026-11-25",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-25-广西电信-软开-秋招-一面二面.md",
+    "title": "广西电信-软开-秋招-一面二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b068fd9000000001603d1ac",
+    "folder": "backend",
+    "publish_time": "2026-11-25",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-25-明阳智能-Java-秋招-一面.md",
+    "title": "明阳智能-Java-秋招-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b065bac000000002b01b1fd",
+    "folder": "backend",
+    "publish_time": "2026-11-25",
+    "type": null
+  },
+  {
     "path": "backend/2026-11-24-深圳某小厂-后端开发-日常实习-一面.md",
     "title": "深圳某小厂后端一面",
     "url": "https://www.xiaohongshu.com/explore/6b0560d300000000180299ff",
@@ -1864,6 +1888,14 @@
     "type": "实习"
   },
   {
+    "path": "agent/2026-10-22-小红书-AI应用开发-一面二面.md",
+    "title": "小红书-AI应用开发-一面二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ad96e03000000002d005198",
+    "folder": "agent",
+    "publish_time": "2026-10-22",
+    "type": null
+  },
+  {
     "path": "agent/2026-10-21-美团-Agent开发-日常实习-一面.md",
     "title": "美团Agent开发一面凉经：RAG被问到第七层，我卡在一个没有标题的Markdown上",
     "url": "https://www.nowcoder.com/feed/main/detail/d944d7a4276c435abbc42400c2bbe69c",
@@ -3384,6 +3416,22 @@
     "type": null
   },
   {
+    "path": "backend/2026-09-22-滴滴-后端开发-日常实习-一面.md",
+    "title": "滴滴-后端开发-日常实习-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ab224d80000000035015d3b",
+    "folder": "backend",
+    "publish_time": "2026-09-22",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-22-腾讯-后台开发游戏安全-日常实习-一面.md",
+    "title": "腾讯-后台开发游戏安全-日常实习-一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6ab22c6a00000000350178b3",
+    "folder": "backend",
+    "publish_time": "2026-09-22",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-21-金蝶-Agent开发-一面.md",
     "title": "金蝶 Agent开发 一面",
     "url": "https://www.nowcoder.com/feed/main/detail/0cfe501739834deb90c2a1f741b7b7fe",
@@ -4755,6 +4803,14 @@
     "path": "agent/2026-08-26-OPPO-AI应用开发-一面.md",
     "title": "2026/8/21 oppo一面记录",
     "url": "https://www.xiaohongshu.com/explore/6a8eeeba000000000b026a21",
+    "folder": "agent",
+    "publish_time": "2026-08-26",
+    "type": null
+  },
+  {
+    "path": "agent/2026-08-26-未注明公司-AI应用开发-一面二面.md",
+    "title": "未注明公司-AI应用开发-一面二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6a8edfb2000000000502959d",
     "folder": "agent",
     "publish_time": "2026-08-26",
     "type": null
