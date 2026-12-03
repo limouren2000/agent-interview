@@ -4,7 +4,7 @@
 
 > 面向准备 Agent、大模型应用和后端秋招、实习的同学，把已经公开的面经按公司、岗位和日期整理在一起。
 >
-> 🔥 **持续更新：已收录至 2026-11-30 的最新面经**
+> 🔥 **持续更新：已收录至 2026-12-01 的最新面经**
 
 <img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1160%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1160 篇">
 <img src="https://img.shields.io/static/v1?label=Agent&message=931&color=3EE0C5&style=for-the-badge" alt="Agent 931">
