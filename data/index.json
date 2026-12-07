@@ -1,5 +1,13 @@
 [
   {
+    "path": "agent/2026-12-06-字节-Agent全栈开发实习-一面二面HR面.md",
+    "title": "agent全栈开发实习无面试经验一把过面经",
+    "url": "https://www.xiaohongshu.com/explore/6b157625000000000a03e8d1",
+    "folder": "agent",
+    "publish_time": "2026-12-06",
+    "type": "实习"
+  },
+  {
     "path": "backend/2026-12-05-深圳艾麦供应链服务-后端开发-一面-挂.md",
     "title": "深圳艾麦供应链服务 后端开发base深圳",
     "url": "https://www.xiaohongshu.com/explore/6b137367000000002903d015",
@@ -112,6 +120,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-12-01-字节-后端-日常实习-一面-凉.md",
+    "title": "字节日常实习一面凉经",
+    "url": "https://www.xiaohongshu.com/explore/6b0e780f00000000290243d3",
+    "folder": "backend",
+    "publish_time": "2026-12-01",
+    "type": "日常实习"
+  },
+  {
     "path": "backend/2026-11-30-得物-后端开发-秋招-一面终面.md",
     "title": "得物-后端开发-秋招-一面终面面经",
     "url": "https://www.xiaohongshu.com/explore/6b0d3c9c000000001b01d97f",
@@ -171,6 +187,14 @@
     "path": "backend/2026-11-30-百度-SRE-一面.md",
     "title": "百度-SRE-一面",
     "url": "https://www.xiaohongshu.com/explore/6b0d7ca60000000018028677",
+    "folder": "backend",
+    "publish_time": "2026-11-30",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-30-字节小红书-后端，Agent-一面.md",
+    "title": "字节、小红书面试有感（后端， Agent）",
+    "url": "https://www.xiaohongshu.com/explore/6b0d26c8000000002b003e51",
     "folder": "backend",
     "publish_time": "2026-11-30",
     "type": null
