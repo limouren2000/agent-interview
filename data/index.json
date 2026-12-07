@@ -120,6 +120,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-12-02-腾讯游戏-一面-挂了.md",
+    "title": "腾讯游戏一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b0f62670000000022030f04",
+    "folder": "agent",
+    "publish_time": "2026-12-02",
+    "type": null
+  },
+  {
     "path": "backend/2026-12-01-字节-后端-日常实习-一面-凉.md",
     "title": "字节日常实习一面凉经",
     "url": "https://www.xiaohongshu.com/explore/6b0e780f00000000290243d3",
@@ -808,6 +816,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-11-14-腾讯wxg-agent开发-一面二面三面hr面.md",
+    "title": "腾讯wxg agent开发面经",
+    "url": "https://www.xiaohongshu.com/explore/6af7fbac000000002c00e408",
+    "folder": "agent",
+    "publish_time": "2026-11-14",
+    "type": null
+  },
+  {
     "path": "agent/2026-11-13-科大讯飞-Agent研发-一面.md",
     "title": "科大讯飞Agent一面",
     "url": "https://www.xiaohongshu.com/explore/6af6b9f9000000002b011598",
@@ -1070,6 +1086,22 @@
     "folder": "backend",
     "publish_time": "2026-11-10",
     "type": null
+  },
+  {
+    "path": "agent/2026-11-10-腾讯wxg-Agent实习-二面.md",
+    "title": "腾讯wxg agent二面",
+    "url": "https://www.xiaohongshu.com/explore/6af320c00000000018028504",
+    "folder": "agent",
+    "publish_time": "2026-11-10",
+    "type": null
+  },
+  {
+    "path": "agent/2026-11-10-腾讯wxg-AI-Agent开发日常实习-一面.md",
+    "title": "腾讯wxg agent一面",
+    "url": "https://www.xiaohongshu.com/explore/6af31eef000000002501eef8",
+    "folder": "agent",
+    "publish_time": "2026-11-10",
+    "type": "日常实习"
   },
   {
     "path": "backend/2026-11-09-硕日新能-Java后端开发-校招-一面.md",
@@ -2310,6 +2342,14 @@
     "folder": "backend",
     "publish_time": "2026-10-25",
     "type": "日常实习"
+  },
+  {
+    "path": "backend/2026-10-25-腾讯wxg微信支付-后台开发-一面.md",
+    "title": "腾讯wxg微信支付一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6add9633000000003301b77a",
+    "folder": "backend",
+    "publish_time": "2026-10-25",
+    "type": null
   },
   {
     "path": "backend/2026-10-24-卓望数码-全栈开发工程师-秋招-AI面.md",
