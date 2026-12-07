@@ -24,6 +24,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-12-04-米哈游-游戏后端开发-一面-挂.md",
+    "title": "米哈游后端一面挂经，手写定时器",
+    "url": "https://www.xiaohongshu.com/explore/6b121d35000000000a03f96f",
+    "folder": "backend",
+    "publish_time": "2026-12-04",
+    "type": null
+  },
+  {
     "path": "agent/2026-12-03-华为-AI应用工程师-AI系统软件-秋招-通软一面华为一二三面.md",
     "title": "秋招最后一舞？",
     "url": "https://www.xiaohongshu.com/explore/6b11535b0000000013003137",
@@ -1852,6 +1860,14 @@
     "title": "深信服-Java-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6ae34300000000002a0052ae",
     "folder": "agent",
+    "publish_time": "2026-10-29",
+    "type": null
+  },
+  {
+    "path": "backend/2026-10-29-字节-后端开发-一面.md",
+    "title": "字节后端1面（被拷打）",
+    "url": "https://www.xiaohongshu.com/explore/6ae2c9f2000000002a026ea1",
+    "folder": "backend",
     "publish_time": "2026-10-29",
     "type": null
   },
@@ -4414,6 +4430,14 @@
     "folder": "backend",
     "publish_time": "2026-09-17",
     "type": null
+  },
+  {
+    "path": "backend/2026-09-17-百度-Go后端开发-日常实习-一面-已过.md",
+    "title": "百度 Go后端开发｜一面已过 面经",
+    "url": "https://www.xiaohongshu.com/explore/6aab34ab00000000280019fd",
+    "folder": "backend",
+    "publish_time": "2026-09-17",
+    "type": "日常实习"
   },
   {
     "path": "agent/2026-09-16-字节跳动-Agent算法.md",
