@@ -8,12 +8,44 @@
     "type": "实习"
   },
   {
+    "path": "agent/2026-12-03-华为-AI应用工程师-AI系统软件-秋招-通软一面华为一二三面.md",
+    "title": "秋招最后一舞？",
+    "url": "https://www.xiaohongshu.com/explore/6b11535b0000000013003137",
+    "folder": "agent",
+    "publish_time": "2026-12-03",
+    "type": "秋招"
+  },
+  {
+    "path": "backend/2026-12-03-字节-国际内容安全平台后端开发-没过.md",
+    "title": "碎碎念(面试的是国际内容安全平台后端开发)",
+    "url": "https://www.xiaohongshu.com/explore/6b11684000000000140207a8",
+    "folder": "backend",
+    "publish_time": "2026-12-03",
+    "type": null
+  },
+  {
     "path": "backend/2026-12-02-大疆-后端-秋招-一面二面.md",
     "title": "大疆一二面",
     "url": "https://www.xiaohongshu.com/explore/6b0f8801000000003400ffe1",
     "folder": "backend",
     "publish_time": "2026-12-02",
     "type": "秋招"
+  },
+  {
+    "path": "agent/2026-12-02-快手-大模型应用开发-日常实习-一面.md",
+    "title": "快手大模型应用开发日常实习一面",
+    "url": "https://www.xiaohongshu.com/explore/6b0f8c50000000002c02a1be",
+    "folder": "agent",
+    "publish_time": "2026-12-02",
+    "type": "日常实习"
+  },
+  {
+    "path": "agent/2026-12-02-智谱华章-大模型技术实习生-一面.md",
+    "title": "智谱华章-大模型技术实习生-一面",
+    "url": "https://www.xiaohongshu.com/explore/6b0ef230000000003400b830",
+    "folder": "agent",
+    "publish_time": "2026-12-02",
+    "type": null
   },
   {
     "path": "backend/2026-11-30-得物-后端开发-秋招-一面终面.md",
@@ -44,6 +76,14 @@
     "title": "中兴-软件开发-AI应用方向-秋招-专业面综合面面经",
     "url": "https://www.xiaohongshu.com/explore/6b0d106e000000002b006d23",
     "folder": "agent",
+    "publish_time": "2026-11-30",
+    "type": "秋招"
+  },
+  {
+    "path": "backend/2026-11-30-哔哩哔哩-后端开发-秋招-一面HR.md",
+    "title": "哔哩哔哩 2027 届秋招面经-后端开发",
+    "url": "https://www.xiaohongshu.com/explore/6b0d694d000000002b0385c7",
+    "folder": "backend",
     "publish_time": "2026-11-30",
     "type": "秋招"
   },
@@ -550,6 +590,14 @@
     "folder": "agent",
     "publish_time": "2026-11-18",
     "type": null
+  },
+  {
+    "path": "backend/2026-11-17-好未来-AI研发-秋招-一面.md",
+    "title": "好未来AI研发秋招一面",
+    "url": "https://www.xiaohongshu.com/explore/6afc17310000000018028bb2",
+    "folder": "backend",
+    "publish_time": "2026-11-17",
+    "type": "秋招"
   },
   {
     "path": "backend/2026-11-16-滴滴-后端-一面.md",
