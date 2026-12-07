@@ -544,6 +544,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-11-24-字节-Agent开发-一面.md",
+    "title": "分享一下前段时间字节Agent开发一面",
+    "url": "https://www.xiaohongshu.com/explore/6b055584000000001c0301a6",
+    "folder": "agent",
+    "publish_time": "2026-11-24",
+    "type": null
+  },
+  {
     "path": "agent/2026-11-23-讯飞-AI-Agent应用研发-秋招-一面.md",
     "title": "讯飞-AI-Agent应用研发-秋招-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6b044179000000001802a1e9",
@@ -1107,6 +1115,14 @@
     "path": "backend/2026-11-09-硕日新能-后端开发-校招-一面.md",
     "title": "硕日新能后端开发一面面经",
     "url": "https://www.xiaohongshu.com/explore/6af1733f000000002c01f458",
+    "folder": "backend",
+    "publish_time": "2026-11-09",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-09-字节-一面.md",
+    "title": "字节一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6af183b2000000002c0198fb",
     "folder": "backend",
     "publish_time": "2026-11-09",
     "type": null
