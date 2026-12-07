@@ -1,5 +1,21 @@
 [
   {
+    "path": "backend/2026-12-04-深圳某初创-后台开发实习-一面.md",
+    "title": "深圳某初创 后台开发实习 一面",
+    "url": "https://www.xiaohongshu.com/explore/6b123f9b0000000028010e76",
+    "folder": "backend",
+    "publish_time": "2026-12-04",
+    "type": "实习"
+  },
+  {
+    "path": "backend/2026-12-02-大疆-后端-秋招-一面二面.md",
+    "title": "大疆一二面",
+    "url": "https://www.xiaohongshu.com/explore/6b0f8801000000003400ffe1",
+    "folder": "backend",
+    "publish_time": "2026-12-02",
+    "type": "秋招"
+  },
+  {
     "path": "backend/2026-11-30-得物-后端开发-秋招-一面终面.md",
     "title": "得物-后端开发-秋招-一面终面面经",
     "url": "https://www.xiaohongshu.com/explore/6b0d3c9c000000001b01d97f",
@@ -78,6 +94,14 @@
     "folder": "agent",
     "publish_time": "2026-11-27",
     "type": null
+  },
+  {
+    "path": "backend/2026-11-27-货拉拉-java实习-三面-凉.md",
+    "title": "货拉拉java实习三面凉经",
+    "url": "https://www.xiaohongshu.com/explore/6b09010200000000180292a7",
+    "folder": "backend",
+    "publish_time": "2026-11-27",
+    "type": "实习"
   },
   {
     "path": "agent/2026-11-26-字节跳动-AI-Agent-校招-面经一.md",
@@ -782,6 +806,14 @@
     "folder": "agent",
     "publish_time": "2026-11-11",
     "type": null
+  },
+  {
+    "path": "agent/2026-11-11-抖音-Agent开发实习生-二面-已过.md",
+    "title": "28届抖音Agent开发实习生二面面经(已过)",
+    "url": "https://www.xiaohongshu.com/explore/6af3f8de000000002b01c003",
+    "folder": "agent",
+    "publish_time": "2026-11-11",
+    "type": "实习"
   },
   {
     "path": "agent/2026-11-10-蔚来-Agent开发-日常实习.md",
