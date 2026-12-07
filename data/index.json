@@ -1192,6 +1192,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-11-06-微店-数开-一面-凉.md",
+    "title": "微店数开一面",
+    "url": "https://www.xiaohongshu.com/explore/6aed5496000000002a013278",
+    "folder": "backend",
+    "publish_time": "2026-11-06",
+    "type": null
+  },
+  {
     "path": "agent/2026-11-05-蔚来-Agent开发-秋招-一面.md",
     "title": "蔚来 agent一面 10.26",
     "url": "https://www.nowcoder.com/feed/main/detail/7cb3b6f122474ea9b860f923a1bd8c0e",
@@ -1379,6 +1387,14 @@
     "path": "backend/2026-11-04-古茗-后端开发管培生-一面-挂.md",
     "title": "古茗 后端开发管培生一面面经",
     "url": "https://www.xiaohongshu.com/explore/6aead998000000001a02bc79",
+    "folder": "backend",
+    "publish_time": "2026-11-04",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-04-字节-大数据开发-一面-凉.md",
+    "title": "字节大数据开发一面凉经",
+    "url": "https://www.xiaohongshu.com/explore/6aeb23ee000000000402e283",
     "folder": "backend",
     "publish_time": "2026-11-04",
     "type": null
@@ -3720,6 +3736,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-09-29-科大讯飞-秋招数开-二面-已oc.md",
+    "title": "科大讯飞-秋招数开面经（已oc）",
+    "url": "https://www.xiaohongshu.com/explore/6abb9dd0000000001500724a",
+    "folder": "backend",
+    "publish_time": "2026-09-29",
+    "type": "秋招"
+  },
+  {
     "path": "backend/2026-09-28-百度-后端开发-秋招-二面.md",
     "title": "百度秋招-后端开发-二面面经",
     "url": "https://www.xiaohongshu.com/explore/6ab9f0f0000000000b006db0",
@@ -4240,6 +4264,22 @@
     "type": null
   },
   {
+    "path": "backend/2026-09-21-拼夕夕-社招数开-一面.md",
+    "title": "拼夕夕社招数开一面面经 细节与体系拉满",
+    "url": "https://www.xiaohongshu.com/explore/6ab0c1f00000000033011364",
+    "folder": "backend",
+    "publish_time": "2026-09-21",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-21-九坤-数开-一面-凉.md",
+    "title": "九坤数开一面凉经",
+    "url": "https://www.xiaohongshu.com/explore/6ab0a31e0000000026021d1c",
+    "folder": "backend",
+    "publish_time": "2026-09-21",
+    "type": null
+  },
+  {
     "path": "agent/2026-09-20-阿里云-AI应用开发-一面.md",
     "title": "阿里云 ai应用开发 一面",
     "url": "https://www.nowcoder.com/feed/main/detail/7e27cf4dedb142d9b643471ba31276ed",
@@ -4323,6 +4363,14 @@
     "path": "backend/2026-09-19-招银云创-后端-一面.md",
     "title": "招银云创后端一面",
     "url": "https://www.xiaohongshu.com/explore/6aae48e4000000000b03623a",
+    "folder": "backend",
+    "publish_time": "2026-09-19",
+    "type": null
+  },
+  {
+    "path": "backend/2026-09-19-哔站-数开-一面-已拿下.md",
+    "title": "27数开哔站一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aae2513000000002901bb6c",
     "folder": "backend",
     "publish_time": "2026-09-19",
     "type": null
