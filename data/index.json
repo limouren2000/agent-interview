@@ -104,6 +104,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-12-02-黑湖科技-AI全栈.md",
+    "title": "12.1 黑湖科技 AI全栈",
+    "url": "https://www.xiaohongshu.com/explore/6b101a2d000000002c034a88",
+    "folder": "agent",
+    "publish_time": "2026-12-02",
+    "type": null
+  },
+  {
     "path": "backend/2026-11-30-得物-后端开发-秋招-一面终面.md",
     "title": "得物-后端开发-秋招-一面终面面经",
     "url": "https://www.xiaohongshu.com/explore/6b0d3c9c000000001b01d97f",
@@ -148,6 +156,14 @@
     "title": "百度 AI Infra工程师 校招一面",
     "url": "https://www.xiaohongshu.com/explore/6b0d696a0000000016019bc5",
     "folder": "backend",
+    "publish_time": "2026-11-30",
+    "type": null
+  },
+  {
+    "path": "agent/2026-11-30-Manus-二面.md",
+    "title": "Manus面试：AI辅助编程测试",
+    "url": "https://www.xiaohongshu.com/explore/6b0d25e20000000009020887",
+    "folder": "agent",
     "publish_time": "2026-11-30",
     "type": null
   },
@@ -504,6 +520,14 @@
     "type": "秋招"
   },
   {
+    "path": "agent/2026-11-23-汇川技术-AI全栈实习（含转正）-一面二面-已收到实习offer.md",
+    "title": "汇川技术 AI 全栈实习（含转正）面经",
+    "url": "https://www.xiaohongshu.com/explore/6b041bf20000000018039157",
+    "folder": "agent",
+    "publish_time": "2026-11-23",
+    "type": "实习"
+  },
+  {
     "path": "backend/2026-11-21-百度-后端开发-日常实习-一面-局部.md",
     "title": "百度后端开发日常实习面经",
     "url": "https://www.xiaohongshu.com/explore/6b00009e000000002a028099",
@@ -612,6 +636,14 @@
     "title": "科大讯飞一面面经，已过",
     "url": "https://www.xiaohongshu.com/explore/6affe79100000000160329f3",
     "folder": "agent",
+    "publish_time": "2026-11-20",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-20-字节-全栈-一面二面.md",
+    "title": "字节全栈面经",
+    "url": "https://www.xiaohongshu.com/explore/6affc7be000000002c00e404",
+    "folder": "backend",
     "publish_time": "2026-11-20",
     "type": null
   },
@@ -1896,6 +1928,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-10-29-腾讯-AI全栈开发-日常实习-一面二面.md",
+    "title": "腾讯AI全栈开发 日常实习 面经",
+    "url": "https://www.xiaohongshu.com/explore/6ae3222f00000000070164c9",
+    "folder": "agent",
+    "publish_time": "2026-10-29",
+    "type": "日常实习"
+  },
+  {
     "path": "agent/2026-10-28-空山慈-AIAgent开发.md",
     "title": "10.26 空山慈 AI agent",
     "url": "https://www.nowcoder.com/feed/main/detail/b36b5d7c3b55467aad56fa8f5eea7539",
@@ -1931,6 +1971,14 @@
     "path": "backend/2026-10-28-金山办公-服务端开发-线下一面.md",
     "title": "金山办公-服务端开发-线下一面面经",
     "url": "https://www.xiaohongshu.com/explore/6ae18590000000000502f260",
+    "folder": "backend",
+    "publish_time": "2026-10-28",
+    "type": null
+  },
+  {
+    "path": "backend/2026-10-28-平安科技-全栈-一面.md",
+    "title": "平安科技一面 ｜ 全栈",
+    "url": "https://www.xiaohongshu.com/explore/6ae1c0e80000000026000cd3",
     "folder": "backend",
     "publish_time": "2026-10-28",
     "type": null
