@@ -520,6 +520,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-11-25-小红书-AI-Coding-一面.md",
+    "title": "小红书AICoding面经",
+    "url": "https://www.xiaohongshu.com/explore/6b06d32c0000000023010648",
+    "folder": "agent",
+    "publish_time": "2026-11-25",
+    "type": "实习"
+  },
+  {
     "path": "backend/2026-11-24-深圳某小厂-后端开发-日常实习-一面.md",
     "title": "深圳某小厂后端一面",
     "url": "https://www.xiaohongshu.com/explore/6b0560d300000000180299ff",
@@ -854,6 +862,22 @@
     "folder": "backend",
     "publish_time": "2026-11-16",
     "type": null
+  },
+  {
+    "path": "backend/2026-11-16-小红书-国际化PE实习生（后端）-一面-挂.md",
+    "title": "小红书国际化PE实习生（后端）一面凉经",
+    "url": "https://www.xiaohongshu.com/explore/6afa853b0000000025012930",
+    "folder": "backend",
+    "publish_time": "2026-11-16",
+    "type": "实习"
+  },
+  {
+    "path": "backend/2026-11-16-小红书-日常实习-二面.md",
+    "title": "小红书日常实习二面",
+    "url": "https://www.xiaohongshu.com/explore/6afab03e000000002c00e709",
+    "folder": "backend",
+    "publish_time": "2026-11-16",
+    "type": "日常实习"
   },
   {
     "path": "agent/2026-11-14-阿里-Agent安全-实习-一面.md",
@@ -1664,6 +1688,14 @@
     "type": "秋招"
   },
   {
+    "path": "agent/2026-11-03-xhs-后端开发-ai-agent-一面.md",
+    "title": "xhs一面",
+    "url": "https://www.xiaohongshu.com/explore/6ae8d9da000000001b031f47",
+    "folder": "agent",
+    "publish_time": "2026-11-03",
+    "type": null
+  },
+  {
     "path": "agent/2026-11-02-千问-Agent开发-社招-一面.md",
     "title": "千问agent社招一面面经",
     "url": "https://www.nowcoder.com/feed/main/detail/25f0445d66b947bf9f979c6acdbf9fef",
@@ -2112,6 +2144,14 @@
     "type": "日常实习"
   },
   {
+    "path": "agent/2026-10-29-小红书-Product-Engineer-AI与全栈方向-一面-未过.md",
+    "title": "小红书 - Product Engineer AI与全栈方向",
+    "url": "https://www.xiaohongshu.com/explore/6ae323b9000000001202de36",
+    "folder": "agent",
+    "publish_time": "2026-10-29",
+    "type": "校招"
+  },
+  {
     "path": "agent/2026-10-28-空山慈-AIAgent开发.md",
     "title": "10.26 空山慈 AI agent",
     "url": "https://www.nowcoder.com/feed/main/detail/b36b5d7c3b55467aad56fa8f5eea7539",
@@ -2270,6 +2310,14 @@
     "folder": "backend",
     "publish_time": "2026-10-27",
     "type": null
+  },
+  {
+    "path": "agent/2026-10-27-小红书-ai应用研发-一面.md",
+    "title": "小红书一面-ai应用研发",
+    "url": "https://www.xiaohongshu.com/explore/6ae0c99100000000230052b0",
+    "folder": "agent",
+    "publish_time": "2026-10-27",
+    "type": "校招"
   },
   {
     "path": "agent/2026-10-26-蔚来-智能体应用研发-一面.md",
