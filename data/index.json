@@ -832,6 +832,14 @@
     "type": "实习"
   },
   {
+    "path": "backend/2026-11-18-pdd-后端-社招-一面-挂.md",
+    "title": "后端社招 pdd一面 面经",
+    "url": "https://www.xiaohongshu.com/explore/6afcff4d000000002b0333ed",
+    "folder": "backend",
+    "publish_time": "2026-11-18",
+    "type": "社招"
+  },
+  {
     "path": "backend/2026-11-17-好未来-AI研发-秋招-一面.md",
     "title": "好未来AI研发秋招一面",
     "url": "https://www.xiaohongshu.com/explore/6afc17310000000018028bb2",
@@ -5582,6 +5590,14 @@
     "folder": "agent",
     "publish_time": "2026-09-07",
     "type": "秋招"
+  },
+  {
+    "path": "backend/2026-09-07-pdd-后端-一面-挂.md",
+    "title": "后端面试（52min）",
+    "url": "https://www.xiaohongshu.com/explore/6a9e8ad700000000110367e1",
+    "folder": "backend",
+    "publish_time": "2026-09-07",
+    "type": null
   },
   {
     "path": "agent/2026-09-06-字节跳动-Agent开发-一面.md",
