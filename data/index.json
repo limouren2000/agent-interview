@@ -48,6 +48,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-12-02-金山办公-服务端研发工程师-全栈开发-一面.md",
+    "title": "金山办公一面",
+    "url": "https://www.xiaohongshu.com/explore/6b0fca4a000000002402d4d6",
+    "folder": "backend",
+    "publish_time": "2026-12-02",
+    "type": null
+  },
+  {
     "path": "backend/2026-11-30-得物-后端开发-秋招-一面终面.md",
     "title": "得物-后端开发-秋招-一面终面面经",
     "url": "https://www.xiaohongshu.com/explore/6b0d3c9c000000001b01d97f",
@@ -526,6 +534,14 @@
     "folder": "backend",
     "publish_time": "2026-11-20",
     "type": "实习"
+  },
+  {
+    "path": "agent/2026-11-20-腾讯-agent开发-一面.md",
+    "title": "腾讯agent开发一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6affa871000000001f014c1a",
+    "folder": "agent",
+    "publish_time": "2026-11-20",
+    "type": null
   },
   {
     "path": "agent/2026-11-19-得物-云原生AI平台研发-一面.md",
