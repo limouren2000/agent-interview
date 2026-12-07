@@ -48,6 +48,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-12-04-百度-实习-一面.md",
+    "title": "百度实习一面记录",
+    "url": "https://www.xiaohongshu.com/explore/6b12dd4b000000000b03bed7",
+    "folder": "agent",
+    "publish_time": "2026-12-04",
+    "type": "实习"
+  },
+  {
     "path": "agent/2026-12-03-华为-AI应用工程师-AI系统软件-秋招-通软一面华为一二三面.md",
     "title": "秋招最后一舞？",
     "url": "https://www.xiaohongshu.com/explore/6b11535b0000000013003137",
@@ -806,6 +814,14 @@
     "folder": "agent",
     "publish_time": "2026-11-18",
     "type": null
+  },
+  {
+    "path": "agent/2026-11-18-Baidu-Agent工程师实习-面试.md",
+    "title": "Baidu Agent工程师实习面试",
+    "url": "https://www.xiaohongshu.com/explore/6afd6930000000002a02d432",
+    "folder": "agent",
+    "publish_time": "2026-11-18",
+    "type": "实习"
   },
   {
     "path": "backend/2026-11-17-好未来-AI研发-秋招-一面.md",
@@ -1728,6 +1744,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-11-02-百度-agent策略工程师-一面.md",
+    "title": "百度agent策略工程师一面",
+    "url": "https://www.xiaohongshu.com/explore/6ae848050000000018029258",
+    "folder": "agent",
+    "publish_time": "2026-11-02",
+    "type": null
+  },
+  {
     "path": "backend/2026-11-01-途虎养车-全栈工程师-业务面.md",
     "title": "途虎养车全栈工程师业务面凉经",
     "url": "https://www.xiaohongshu.com/explore/6ae73153000000000e02cb0d",
@@ -2502,6 +2526,14 @@
     "folder": "agent",
     "publish_time": "2026-10-24",
     "type": null
+  },
+  {
+    "path": "backend/2026-10-24-百度-日常后端-一面.md",
+    "title": "百度一面",
+    "url": "https://www.xiaohongshu.com/explore/6adba0d7000000002c019311",
+    "folder": "backend",
+    "publish_time": "2026-10-24",
+    "type": "日常实习"
   },
   {
     "path": "backend/2026-10-23-小红书-AI开放小工具后端开发-实习-二面.md",
@@ -4104,6 +4136,14 @@
     "type": "秋招"
   },
   {
+    "path": "agent/2026-09-28-百度-agent开发-一面-约了二面.md",
+    "title": "百度 agent 开发一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aba776c0000000001008a4d",
+    "folder": "agent",
+    "publish_time": "2026-09-28",
+    "type": "实习"
+  },
+  {
     "path": "agent/2026-09-27-字节跳动-Agent研发实习生-一面.md",
     "title": "字节agent研发实习生一面面经",
     "url": "https://www.xiaohongshu.com/explore/6ab8bee4000000000a027c88",
@@ -4740,6 +4780,14 @@
     "title": "coros高驰-全栈-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6aacf4b8000000001103381c",
     "folder": "backend",
+    "publish_time": "2026-09-18",
+    "type": null
+  },
+  {
+    "path": "agent/2026-09-18-百度-Agent-一面.md",
+    "title": "百度 Agent 一面",
+    "url": "https://www.xiaohongshu.com/explore/6aad26420000000029016fd8",
+    "folder": "agent",
     "publish_time": "2026-09-18",
     "type": null
   },
