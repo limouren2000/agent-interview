@@ -680,6 +680,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-11-16-字节-后端-日常实习-一面-已挂.md",
+    "title": "字节日常实习后端一面凉经",
+    "url": "https://www.xiaohongshu.com/explore/6afb2196000000002a00d7c2",
+    "folder": "backend",
+    "publish_time": "2026-11-16",
+    "type": "日常实习"
+  },
+  {
     "path": "agent/2026-11-14-阿里-Agent安全-实习-一面.md",
     "title": "阿里Agent安全一面凉经",
     "url": "https://www.xiaohongshu.com/explore/6af7dcb7000000002b019295",
@@ -1356,6 +1364,14 @@
     "title": "如题 华为线上三面速通",
     "url": "https://www.xiaohongshu.com/explore/6aeae186000000001a02136f",
     "folder": "agent",
+    "publish_time": "2026-11-04",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-04-古茗-后端开发管培生-一面-挂.md",
+    "title": "古茗 后端开发管培生一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6aead998000000001a02bc79",
+    "folder": "backend",
     "publish_time": "2026-11-04",
     "type": null
   },

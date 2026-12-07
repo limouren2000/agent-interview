@@ -6,10 +6,10 @@
 >
 > 🔥 **持续更新：已收录至 2026-12-05 的最新面经**
 
-<img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1181%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1181 篇">
+<img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1183%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1183 篇">
 <img src="https://img.shields.io/static/v1?label=Agent&message=938&color=3EE0C5&style=for-the-badge" alt="Agent 938">
-<img src="https://img.shields.io/static/v1?label=%E5%90%8E%E7%AB%AF&message=243&color=8BA4C8&style=for-the-badge" alt="后端 243">
-<img src="https://img.shields.io/static/v1?label=%E6%9D%A5%E6%BA%90&message=%E7%89%9B%E5%AE%A2%20586%20%C2%B7%20%E5%B0%8F%E7%BA%A2%E4%B9%A6%20595&color=5B7CFA&style=for-the-badge" alt="来源 牛客 586 · 小红书 595">
+<img src="https://img.shields.io/static/v1?label=%E5%90%8E%E7%AB%AF&message=245&color=8BA4C8&style=for-the-badge" alt="后端 245">
+<img src="https://img.shields.io/static/v1?label=%E6%9D%A5%E6%BA%90&message=%E7%89%9B%E5%AE%A2%20586%20%C2%B7%20%E5%B0%8F%E7%BA%A2%E4%B9%A6%20597&color=5B7CFA&style=for-the-badge" alt="来源 牛客 586 · 小红书 597">
 <img src="https://img.shields.io/static/v1?label=%E6%9B%B4%E6%96%B0&message=2026-12-07&color=3D4F6F&style=for-the-badge" alt="更新 2026-12-07">
 <a href="https://github.com/limouren2000/agent-interview/stargazers"><img src="https://img.shields.io/github/stars/limouren2000/agent-interview?style=for-the-badge" alt="GitHub stars"></a>
 <a href="#版权"><img src="https://img.shields.io/static/v1?label=copyright&message=%E5%8E%9F%E4%BD%9C%E8%80%85%E6%89%80%E6%9C%89&color=6B7280&style=for-the-badge" alt="版权归原作者"></a>
@@ -37,9 +37,9 @@
 
 ## 亮点
 
-- 📚 **1181 篇**公开面经，一篇一个文件，按发帖日期排列
-- 🧭 分成 **Agent / 大模型应用（938）** 和 **后端（243）** 两个目录
-- 🔗 来源以 **牛客 586**、**小红书 595** 为主
+- 📚 **1183 篇**公开面经，一篇一个文件，按发帖日期排列
+- 🧭 分成 **Agent / 大模型应用（938）** 和 **后端（245）** 两个目录
+- 🔗 来源以 **牛客 586**、**小红书 597** 为主
 - 🗓️ 发帖跨度 **2025-11-03 至 2026-12-05**，统计随收录更新
 - 🗂️ 每篇含一行基本信息、速览，以及按原文顺序整理的正文
 - ⚠️ 本仓库整理已公开的帖子，不声称对每篇都做了独立真伪核验
@@ -65,13 +65,13 @@
 
 | 收录 | Agent / 大模型应用 | 后端 | 来源 | 发帖跨度 |
 | --- | --- | --- | --- | --- |
-| 1181 篇 | 938 | 243 | 牛客 586 · 小红书 595 | 2025-11-03 至 2026-12-05 |
+| 1183 篇 | 938 | 245 | 牛客 586 · 小红书 597 | 2025-11-03 至 2026-12-05 |
 
 统计与 [`data/index.json`](data/index.json) 及 `agent/`、`backend/` 目录文件一致，随收录更新。公司、岗位和月份分布都从文件名或索引字段计算，不含未具名条目，也不另外编造考点标签。
 
 ### 热门公司 Top 15
 
-按文件名中的公司字段统计，不含「未具名公司」「小厂」等泛称。占比按全部 1181 篇计算。
+按文件名中的公司字段统计，不含「未具名公司」「小厂」等泛称。占比按全部 1183 篇计算。
 
 | 排名 | 公司 | 篇数 | 占比 | 分布 |
 | ---: | --- | ---: | ---: | --- |
@@ -107,16 +107,16 @@
 | 2026-06 | 17 | 1.4% | █ |
 | 2026-07 | 44 | 3.7% | ███ |
 | 2026-08 | 136 | 11.5% | ██████████ |
-| 2026-09 | 212 | 18.0% | ████████████████ |
-| 2026-10 | 264 | 22.4% | ████████████████████ |
-| 2026-11 | 179 | 15.2% | ██████████████ |
+| 2026-09 | 212 | 17.9% | ████████████████ |
+| 2026-10 | 264 | 22.3% | ████████████████████ |
+| 2026-11 | 181 | 15.3% | ██████████████ |
 | 2026-12 | 12 | 1.0% | █ |
 
 ### 常见岗位
 
-从文件名里统计到的常见岗位（取公司名后的岗位字段，按出现次数；不含轮次、招聘类型和未具名条目）：`Agent开发` 316 `AI应用开发` 168 `AIAgent开发` 89 `后端开发` 45 `后端` 41 `大模型应用开发` 26 `Agent` 26 `AI应用研发` 23 `Agent算法` 21 `后端Agent开发` 20 `大模型应用算法` 19 `AI全栈` 14 `Java` 11 `服务端开发` 11 `AIAgent` 11
+从文件名里统计到的常见岗位（取公司名后的岗位字段，按出现次数；不含轮次、招聘类型和未具名条目）：`Agent开发` 316 `AI应用开发` 168 `AIAgent开发` 89 `后端开发` 45 `后端` 42 `大模型应用开发` 26 `Agent` 26 `AI应用研发` 23 `Agent算法` 21 `后端Agent开发` 20 `大模型应用算法` 19 `AI全栈` 14 `Java` 11 `服务端开发` 11 `AIAgent` 11
 
-index 里已填写招聘类型的 513 篇（其余未填，不补推）：`实习` 199 `秋招` 141 `日常实习` 66 `暑期实习` 49 `校招` 31 `社招` 20 `提前批` 5 `春招` 2
+index 里已填写招聘类型的 514 篇（其余未填，不补推）：`实习` 199 `秋招` 141 `日常实习` 67 `暑期实习` 49 `校招` 31 `社招` 20 `提前批` 5 `春招` 2
 
 ## 目录
 
@@ -1116,7 +1116,7 @@ index 里已填写招聘类型的 513 篇（其余未填，不补推）：`实�
 | 2026-11-25 | 广西电信-软开-秋招-一面二面面经 | [文件](backend/2026-11-25-广西电信-软开-秋招-一面二面.md) | [原文](https://www.xiaohongshu.com/explore/6b068fd9000000001603d1ac) |
 
 <details>
-<summary>更早的 213 篇</summary>
+<summary>更早的 215 篇</summary>
 
 | 发帖日期 | 标题 | 文件 | 原文 |
 | --- | --- | --- | --- |
@@ -1137,6 +1137,7 @@ index 里已填写招聘类型的 513 篇（其余未填，不补推）：`实�
 | 2026-11-20 | 腾讯IEG后端实习面经 | [文件](backend/2026-11-20-腾讯IEG-后端-实习-一面二面三面.md) | [原文](https://www.xiaohongshu.com/explore/6b0020a7000000002b03795b) |
 | 2026-11-17 | 好未来AI研发秋招一面 | [文件](backend/2026-11-17-好未来-AI研发-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6afc17310000000018028bb2) |
 | 2026-11-16 | 滴滴-后端-一面面经 | [文件](backend/2026-11-16-滴滴-后端-一面.md) | [原文](https://www.xiaohongshu.com/explore/6afad928000000002203ae19) |
+| 2026-11-16 | 字节日常实习后端一面凉经 | [文件](backend/2026-11-16-字节-后端-日常实习-一面-已挂.md) | [原文](https://www.xiaohongshu.com/explore/6afb2196000000002a00d7c2) |
 | 2026-11-14 | WXG腾讯-二面面经 | [文件](backend/2026-11-14-腾讯WXG-二面.md) | [原文](https://www.xiaohongshu.com/explore/6af85182000000002a01d860) |
 | 2026-11-12 | 中移卓望开发岗AI面面试题 | [文件](backend/2026-11-12-中移卓望-开发岗-校招-AI面.md) | [原文](https://www.xiaohongshu.com/explore/6af51c1d000000001802a39d) |
 | 2026-11-12 | 某医疗厂java实习一面-面经 | [文件](backend/2026-11-12-某医疗厂-Java-实习-一面.md) | [原文](https://www.xiaohongshu.com/explore/6af597ff000000002a02f80c) |
@@ -1160,6 +1161,7 @@ index 里已填写招聘类型的 513 篇（其余未填，不补推）：`实�
 | 2026-11-05 | 字节秋招后端一面面经 | [文件](backend/2026-11-05-字节跳动-后端-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aec93db000000001a02aa65) |
 | 2026-11-05 | 得物-Golang开发-秋招-一面面经 | [文件](backend/2026-11-05-得物-Golang开发-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6aec8a6f000000001b030ead) |
 | 2026-11-04 | 货拉拉-后端二面面经 | [文件](backend/2026-11-04-货拉拉-后端-二面.md) | [原文](https://www.xiaohongshu.com/explore/6ae973f6000000001f01790b) |
+| 2026-11-04 | 古茗 后端开发管培生一面面经 | [文件](backend/2026-11-04-古茗-后端开发管培生-一面-挂.md) | [原文](https://www.xiaohongshu.com/explore/6aead998000000001a02bc79) |
 | 2026-11-03 | 货拉拉-后端一面面经 | [文件](backend/2026-11-03-货拉拉-后端-一面.md) | [原文](https://www.xiaohongshu.com/explore/6ae827de0000000003008881) |
 | 2026-11-03 | 启云方三面面经 | [文件](backend/2026-11-03-启云方-后端开发-校招-三面.md) | [原文](https://www.xiaohongshu.com/explore/6ae9474100000000030176c2) |
 | 2026-11-02 | 11.2 天翼云面试记录 | [文件](backend/2026-11-02-天翼云-C++后端开发-秋招-一面.md) | [原文](https://www.xiaohongshu.com/explore/6ae83aef000000001900040f) |
