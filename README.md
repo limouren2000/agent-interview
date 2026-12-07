@@ -6,10 +6,10 @@
 >
 > 🔥 **持续更新：已收录至 2026-12-06 的最新面经**
 
-<img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1219%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1219 篇">
-<img src="https://img.shields.io/static/v1?label=Agent&message=953&color=3EE0C5&style=for-the-badge" alt="Agent 953">
+<img src="https://img.shields.io/static/v1?label=%E6%94%B6%E5%BD%95&message=1220%20%E7%AF%87&color=7C9CFF&style=for-the-badge" alt="收录 1220 篇">
+<img src="https://img.shields.io/static/v1?label=Agent&message=954&color=3EE0C5&style=for-the-badge" alt="Agent 954">
 <img src="https://img.shields.io/static/v1?label=%E5%90%8E%E7%AB%AF&message=266&color=8BA4C8&style=for-the-badge" alt="后端 266">
-<img src="https://img.shields.io/static/v1?label=%E6%9D%A5%E6%BA%90&message=%E7%89%9B%E5%AE%A2%20586%20%C2%B7%20%E5%B0%8F%E7%BA%A2%E4%B9%A6%20633&color=5B7CFA&style=for-the-badge" alt="来源 牛客 586 · 小红书 633">
+<img src="https://img.shields.io/static/v1?label=%E6%9D%A5%E6%BA%90&message=%E7%89%9B%E5%AE%A2%20586%20%C2%B7%20%E5%B0%8F%E7%BA%A2%E4%B9%A6%20634&color=5B7CFA&style=for-the-badge" alt="来源 牛客 586 · 小红书 634">
 <img src="https://img.shields.io/static/v1?label=%E6%9B%B4%E6%96%B0&message=2026-12-07&color=3D4F6F&style=for-the-badge" alt="更新 2026-12-07">
 <a href="https://github.com/limouren2000/agent-interview/stargazers"><img src="https://img.shields.io/github/stars/limouren2000/agent-interview?style=for-the-badge" alt="GitHub stars"></a>
 <a href="#版权"><img src="https://img.shields.io/static/v1?label=copyright&message=%E5%8E%9F%E4%BD%9C%E8%80%85%E6%89%80%E6%9C%89&color=6B7280&style=for-the-badge" alt="版权归原作者"></a>
@@ -37,9 +37,9 @@
 
 ## 亮点
 
-- 📚 **1219 篇**公开面经，一篇一个文件，按发帖日期排列
-- 🧭 分成 **Agent / 大模型应用（953）** 和 **后端（266）** 两个目录
-- 🔗 来源以 **牛客 586**、**小红书 633** 为主
+- 📚 **1220 篇**公开面经，一篇一个文件，按发帖日期排列
+- 🧭 分成 **Agent / 大模型应用（954）** 和 **后端（266）** 两个目录
+- 🔗 来源以 **牛客 586**、**小红书 634** 为主
 - 🗓️ 发帖跨度 **2025-11-03 至 2026-12-06**，统计随收录更新
 - 🗂️ 每篇含一行基本信息、速览，以及按原文顺序整理的正文
 - ⚠️ 本仓库整理已公开的帖子，不声称对每篇都做了独立真伪核验
@@ -65,13 +65,13 @@
 
 | 收录 | Agent / 大模型应用 | 后端 | 来源 | 发帖跨度 |
 | --- | --- | --- | --- | --- |
-| 1219 篇 | 953 | 266 | 牛客 586 · 小红书 633 | 2025-11-03 至 2026-12-06 |
+| 1220 篇 | 954 | 266 | 牛客 586 · 小红书 634 | 2025-11-03 至 2026-12-06 |
 
 统计与 [`data/index.json`](data/index.json) 及 `agent/`、`backend/` 目录文件一致，随收录更新。公司、岗位和月份分布都从文件名或索引字段计算，不含未具名条目，也不另外编造考点标签。
 
 ### 热门公司 Top 15
 
-按文件名中的公司字段统计，不含「未具名公司」「小厂」等泛称。占比按全部 1219 篇计算。
+按文件名中的公司字段统计，不含「未具名公司」「小厂」等泛称。占比按全部 1220 篇计算。
 
 | 排名 | 公司 | 篇数 | 占比 | 分布 |
 | ---: | --- | ---: | ---: | --- |
@@ -80,7 +80,7 @@
 | 3 | 百度 | 58 | 4.8% | ████████ |
 | 4 | 快手 | 57 | 4.7% | ████████ |
 | 5 | 小红书 | 43 | 3.5% | ██████ |
-| 6 | 美团 | 38 | 3.1% | █████ |
+| 6 | 美团 | 39 | 3.2% | █████ |
 | 7 | 腾讯 | 37 | 3.0% | █████ |
 | 8 | 蚂蚁集团 | 31 | 2.5% | ████ |
 | 9 | 拼多多 | 29 | 2.4% | ████ |
@@ -106,10 +106,10 @@
 | 2026-05 | 46 | 3.8% | ███ |
 | 2026-06 | 17 | 1.4% | █ |
 | 2026-07 | 44 | 3.6% | ███ |
-| 2026-08 | 136 | 11.2% | ██████████ |
+| 2026-08 | 136 | 11.1% | ██████████ |
 | 2026-09 | 218 | 17.9% | ████████████████ |
-| 2026-10 | 270 | 22.1% | ████████████████████ |
-| 2026-11 | 197 | 16.2% | ███████████████ |
+| 2026-10 | 271 | 22.2% | ████████████████████ |
+| 2026-11 | 197 | 16.1% | ███████████████ |
 | 2026-12 | 20 | 1.6% | █ |
 
 ### 常见岗位
@@ -163,7 +163,7 @@ index 里已填写招聘类型的 523 篇（其余未填，不补推）：`实�
 | 2026-11-24 | 美团Keeta-AI应用开发-二面面经 | [文件](agent/2026-11-24-美团Keeta-AI应用开发-二面.md) | [原文](https://www.xiaohongshu.com/explore/6b0520e3000000002a02ed72) |
 
 <details>
-<summary>更早的 923 篇</summary>
+<summary>更早的 924 篇</summary>
 
 | 发帖日期 | 标题 | 文件 | 原文 |
 | --- | --- | --- | --- |
@@ -301,6 +301,7 @@ index 里已填写招聘类型的 523 篇（其余未填，不补推）：`实�
 | 2026-10-28 | 10.26 空山慈 AI agent | [文件](agent/2026-10-28-空山慈-AIAgent开发.md) | [原文](https://www.nowcoder.com/feed/main/detail/b36b5d7c3b55467aad56fa8f5eea7539) |
 | 2026-10-28 | 字节ai应用开发-全栈 一面 | [文件](agent/2026-10-28-字节跳动-AI应用开发-一面.md) | [原文](https://www.nowcoder.com/feed/main/detail/0b5e25bcbe5244ffaaf8a8ed36f859c4) |
 | 2026-10-28 | 蚂蚁AI Lab-智能体与大模型应用实习面经 | [文件](agent/2026-10-28-蚂蚁AILab-智能体与大模型应用工程-实习.md) | [原文](https://www.xiaohongshu.com/explore/6ae1e8b2000000002a0302bf) |
+| 2026-10-28 | 美团AI coding项目一面 | [文件](agent/2026-10-28-美团-AI-coding项目-一面.md) | [原文](https://www.xiaohongshu.com/explore/6ae1e4d2000000000502f34f) |
 | 2026-10-27 | 10.27 华宇信息 agent开发 社招两年 | [文件](agent/2026-10-27-华宇信息-Agent开发-社招.md) | [原文](https://www.nowcoder.com/feed/main/detail/cdf15b93310e40f6936168a93db504c7) |
 | 2026-10-27 | 上海模算归巢测试开发工程师（Agent产品方向） | [文件](agent/2026-10-27-模算归巢-Agent测试开发.md) | [原文](https://www.nowcoder.com/feed/main/detail/b9488da3bac54ceeaf5de85d7b507eaf) |
 | 2026-10-27 | 阿里-AI应用开发二面实习面经 | [文件](agent/2026-10-27-阿里巴巴-AI应用开发-实习-二面.md) | [原文](https://www.xiaohongshu.com/explore/6ae0a285000000002501d3d1) |
