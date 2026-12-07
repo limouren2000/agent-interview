@@ -1,5 +1,13 @@
 [
   {
+    "path": "backend/2026-12-05-深圳艾麦供应链服务-后端开发-一面-挂.md",
+    "title": "深圳艾麦供应链服务 后端开发base深圳",
+    "url": "https://www.xiaohongshu.com/explore/6b137367000000002903d015",
+    "folder": "backend",
+    "publish_time": "2026-12-05",
+    "type": null
+  },
+  {
     "path": "backend/2026-12-04-深圳某初创-后台开发实习-一面.md",
     "title": "深圳某初创 后台开发实习 一面",
     "url": "https://www.xiaohongshu.com/explore/6b123f9b0000000028010e76",
@@ -235,6 +243,14 @@
     "path": "backend/2026-11-26-虾皮-研发工程师-一面.md",
     "title": "虾皮-研发工程师-一面面经",
     "url": "https://www.xiaohongshu.com/explore/6b085120000000002500a043",
+    "folder": "backend",
+    "publish_time": "2026-11-26",
+    "type": null
+  },
+  {
+    "path": "backend/2026-11-26-上海易博图科技-全栈开发.md",
+    "title": "上海易博图科技 全栈开发",
+    "url": "https://www.xiaohongshu.com/explore/6b07da38000000002602590d",
     "folder": "backend",
     "publish_time": "2026-11-26",
     "type": null
