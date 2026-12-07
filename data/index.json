@@ -40,6 +40,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-12-04-QwenC-AI研发-一面.md",
+    "title": "QwenC-AI研发-一面",
+    "url": "https://www.xiaohongshu.com/explore/6b1293b0000000002601105c",
+    "folder": "agent",
+    "publish_time": "2026-12-04",
+    "type": null
+  },
+  {
     "path": "agent/2026-12-03-华为-AI应用工程师-AI系统软件-秋招-通软一面华为一二三面.md",
     "title": "秋招最后一舞？",
     "url": "https://www.xiaohongshu.com/explore/6b11535b0000000013003137",
@@ -70,6 +78,14 @@
     "folder": "agent",
     "publish_time": "2026-12-03",
     "type": null
+  },
+  {
+    "path": "agent/2026-12-03-阿里云数科-一面-挂了.md",
+    "title": "27届秋招面经01｜阿里云数科一面",
+    "url": "https://www.xiaohongshu.com/explore/6b10bd580000000013007aaa",
+    "folder": "agent",
+    "publish_time": "2026-12-03",
+    "type": "秋招"
   },
   {
     "path": "backend/2026-12-02-大疆-后端-秋招-一面二面.md",
@@ -123,6 +139,14 @@
     "path": "agent/2026-12-02-腾讯游戏-一面-挂了.md",
     "title": "腾讯游戏一面面经",
     "url": "https://www.xiaohongshu.com/explore/6b0f62670000000022030f04",
+    "folder": "agent",
+    "publish_time": "2026-12-02",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-02-阿里云-agent架构.md",
+    "title": "阿里云Agent面试题复盘（超详细版）",
+    "url": "https://www.xiaohongshu.com/explore/6b0f7bf7000000002100c572",
     "folder": "agent",
     "publish_time": "2026-12-02",
     "type": null
@@ -2088,6 +2112,14 @@
     "type": null
   },
   {
+    "path": "backend/2026-10-28-阿里-Agent-Infra-二面.md",
+    "title": "阿里 Agent Infra 二面：一面挖三段，二面只挖一段",
+    "url": "https://www.xiaohongshu.com/explore/6ae1bfcb000000002802b664",
+    "folder": "backend",
+    "publish_time": "2026-10-28",
+    "type": null
+  },
+  {
     "path": "agent/2026-10-27-华宇信息-Agent开发-社招.md",
     "title": "10.27 华宇信息 agent开发 社招两年",
     "url": "https://www.nowcoder.com/feed/main/detail/cdf15b93310e40f6936168a93db504c7",
@@ -3084,6 +3116,14 @@
     "title": "侥幸入池",
     "url": "https://www.xiaohongshu.com/explore/6ad3448a000000001203fde9",
     "folder": "agent",
+    "publish_time": "2026-10-17",
+    "type": null
+  },
+  {
+    "path": "backend/2026-10-17-阿里-Agent-Infra-一面.md",
+    "title": "阿里 Agent Infra 一面，没八股，全是项目",
+    "url": "https://www.xiaohongshu.com/explore/6ad323ed000000001803ad71",
+    "folder": "backend",
     "publish_time": "2026-10-17",
     "type": null
   },
