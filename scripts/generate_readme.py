@@ -700,7 +700,7 @@ def render_readme(stats: Stats, catalogs: dict[str, list[CatalogRow]], entries: 
 
 ## 交流群
 
-欢迎加入微信群「Agent 面经共创小分队」，也欢迎大家进群讨论和交流。下方二维码有效期至 2026-12-03，过期后请换用新码。
+欢迎加入微信群「Agent 面经共创小分队」，也欢迎大家进群讨论和交流。下方二维码有效期至 2026-12-18，过期后请换用新码。
 
 <p align="center">
   <img src="assets/wechat-group-qr.jpg" alt="Agent 面经共创小分队 微信群二维码" width="280">

@@ -241,7 +241,7 @@ class GenerateRepoTests(unittest.TestCase):
             self.assertIn("Agent 面经共创小分队", readme)
             self.assertIn("欢迎大家进群讨论和交流", readme)
             self.assertIn("assets/wechat-group-qr.jpg", readme)
-            self.assertIn("2026-12-03", readme)
+            self.assertIn("有效期至 2026-12-18", readme)
             self.assertIn("(#交流群)", readme)
             self.assertIn("img.shields.io", readme)
             self.assertIn("面向准备 Agent、大模型应用和后端秋招、实习的同学", readme)
