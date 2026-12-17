@@ -40,6 +40,14 @@
     "type": null
   },
   {
+    "path": "agent/2026-12-16-未注明公司-前端转agent面试.md",
+    "title": "前端转agent面试",
+    "url": "https://www.xiaohongshu.com/explore/6b220e28000000001100f7e4",
+    "folder": "agent",
+    "publish_time": "2026-12-16",
+    "type": null
+  },
+  {
     "path": "agent/2026-12-13-虾皮-日常实习生-研发工程师-二面.md",
     "title": "虾皮二面面经",
     "url": "https://www.xiaohongshu.com/explore/6b1ea603000000001100c492",
@@ -64,12 +72,36 @@
     "type": null
   },
   {
+    "path": "agent/2026-12-13-小红书-Agent全栈开发-一面-挂.md",
+    "title": "小红书Agent全栈开发面经(好像是这个名字)",
+    "url": "https://www.xiaohongshu.com/explore/6b1e4190000000000c00d746",
+    "folder": "agent",
+    "publish_time": "2026-12-13",
+    "type": null
+  },
+  {
     "path": "agent/2026-12-12-虾皮-SSC-日常-研发实习生-二面.md",
     "title": "虾皮-SSC-日常二面 面经",
     "url": "https://www.xiaohongshu.com/explore/6b1d56d20000000013009343",
     "folder": "agent",
     "publish_time": "2026-12-12",
     "type": "日常实习"
+  },
+  {
+    "path": "agent/2026-12-12-百度-agent-一面.md",
+    "title": "百度agent一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b1cd3fa0000000028012c26",
+    "folder": "agent",
+    "publish_time": "2026-12-12",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-11-百度-agent开发-一面.md",
+    "title": "百度agent开发面经",
+    "url": "https://www.xiaohongshu.com/explore/6b1bd388000000001201d20a",
+    "folder": "agent",
+    "publish_time": "2026-12-11",
+    "type": null
   },
   {
     "path": "agent/2026-12-06-字节-Agent全栈开发实习-一面二面HR面.md",
