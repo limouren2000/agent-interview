@@ -1,5 +1,37 @@
 [
   {
+    "path": "agent/2026-12-17-小红书-Agent开发-一面-已过.md",
+    "title": "小红书 Agent 开发一面",
+    "url": "https://www.xiaohongshu.com/explore/6b23d6040000000026013f1b",
+    "folder": "agent",
+    "publish_time": "2026-12-17",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-17-顺丰-大模型.md",
+    "title": "顺丰大模型面经",
+    "url": "https://www.xiaohongshu.com/explore/6b23b107000000002a010fac",
+    "folder": "agent",
+    "publish_time": "2026-12-17",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-17-百度-agent全栈-一面.md",
+    "title": "百度 agent 全栈一面",
+    "url": "https://www.xiaohongshu.com/explore/6b23974400000000060255b3",
+    "folder": "agent",
+    "publish_time": "2026-12-17",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-17-美团-agent研发.md",
+    "title": "美团agent研发面经",
+    "url": "https://www.xiaohongshu.com/explore/6b238011000000002503b7a2",
+    "folder": "agent",
+    "publish_time": "2026-12-17",
+    "type": null
+  },
+  {
     "path": "agent/2026-12-16-百度-agent-二面.md",
     "title": "百度agent二面面经",
     "url": "https://www.xiaohongshu.com/explore/6b22a97d000000001003e845",
@@ -45,6 +77,22 @@
     "url": "https://www.xiaohongshu.com/explore/6b220e28000000001100f7e4",
     "folder": "agent",
     "publish_time": "2026-12-16",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-15-阿里云-agent开发-一面.md",
+    "title": "阿里云agent开发一面",
+    "url": "https://www.xiaohongshu.com/explore/6b21037f00000000040193b5",
+    "folder": "agent",
+    "publish_time": "2026-12-15",
+    "type": null
+  },
+  {
+    "path": "backend/2026-12-15-字节-后端开发-一面.md",
+    "title": "字节后端开发一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b20e349000000000d006095",
+    "folder": "backend",
+    "publish_time": "2026-12-15",
     "type": null
   },
   {
