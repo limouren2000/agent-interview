@@ -32,6 +32,22 @@
     "type": "社招"
   },
   {
+    "path": "agent/2026-12-21-小红书-Agent开发-二面-已oc.md",
+    "title": "小红书 Agent 开发二面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b28f00e000000000901f6e6",
+    "folder": "agent",
+    "publish_time": "2026-12-21",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-19-字节-agent开发-秋招.md",
+    "title": "字节秋招agent开发面经",
+    "url": "https://www.xiaohongshu.com/explore/6b2685be000000001b0282f3",
+    "folder": "agent",
+    "publish_time": "2026-12-19",
+    "type": "秋招"
+  },
+  {
     "path": "agent/2026-12-18-小红书-AI全栈-实习-一面.md",
     "title": "小红书 ai 全栈一面面经",
     "url": "https://www.xiaohongshu.com/explore/6b24dada000000002903d317",
@@ -70,6 +86,14 @@
     "folder": "agent",
     "publish_time": "2026-12-17",
     "type": null
+  },
+  {
+    "path": "backend/2026-12-17-字节-tt-后端-日常实习-一面.md",
+    "title": "字节tt后端日常实习一面",
+    "url": "https://www.xiaohongshu.com/explore/6b23de4c000000001003e4d5",
+    "folder": "backend",
+    "publish_time": "2026-12-17",
+    "type": "日常实习"
   },
   {
     "path": "agent/2026-12-16-百度-agent-二面.md",
