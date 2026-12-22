@@ -1,5 +1,45 @@
 [
   {
+    "path": "agent/2026-12-22-虾皮-Agent岗-社招-一面二面三面四面.md",
+    "title": "虾皮 Agent 面经：三轮都问了同一题",
+    "url": "https://www.xiaohongshu.com/explore/6b296688000000000f032bff",
+    "folder": "agent",
+    "publish_time": "2026-12-22",
+    "type": "社招"
+  },
+  {
+    "path": "agent/2026-12-22-未注明公司-深圳小厂-Agent-实习.md",
+    "title": "12.21 深圳一家小厂的Agent面经",
+    "url": "https://www.xiaohongshu.com/explore/6b29bd4b00000000090190a3",
+    "folder": "agent",
+    "publish_time": "2026-12-22",
+    "type": "实习"
+  },
+  {
+    "path": "agent/2026-12-21-未注明公司-agent-中厂面经.md",
+    "title": "中厂面经",
+    "url": "https://www.xiaohongshu.com/explore/6b28efb8000000000f028cd1",
+    "folder": "agent",
+    "publish_time": "2026-12-21",
+    "type": null
+  },
+  {
+    "path": "agent/2026-12-21-腾讯-AI-Agent开发-社招-一面-已过.md",
+    "title": "腾讯AI Agent开发一面社招真实面经",
+    "url": "https://www.xiaohongshu.com/explore/6b28c96700000000280200c3",
+    "folder": "agent",
+    "publish_time": "2026-12-21",
+    "type": "社招"
+  },
+  {
+    "path": "agent/2026-12-18-小红书-AI全栈-实习-一面.md",
+    "title": "小红书 ai 全栈一面面经",
+    "url": "https://www.xiaohongshu.com/explore/6b24dada000000002903d317",
+    "folder": "agent",
+    "publish_time": "2026-12-18",
+    "type": "实习"
+  },
+  {
     "path": "agent/2026-12-17-小红书-Agent开发-一面-已过.md",
     "title": "小红书 Agent 开发一面",
     "url": "https://www.xiaohongshu.com/explore/6b23d6040000000026013f1b",
@@ -678,6 +718,14 @@
     "folder": "agent",
     "publish_time": "2026-11-25",
     "type": "实习"
+  },
+  {
+    "path": "agent/2026-11-25-同花顺-AI-agent开发工程师-ACMer-一面-已挂.md",
+    "title": "同花顺 acm专项一面面经（已挂）",
+    "url": "https://www.xiaohongshu.com/explore/6b06e808000000002b031cd5",
+    "folder": "agent",
+    "publish_time": "2026-11-25",
+    "type": null
   },
   {
     "path": "backend/2026-11-24-深圳某小厂-后端开发-日常实习-一面.md",
